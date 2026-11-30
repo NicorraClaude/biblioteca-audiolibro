@@ -1,5 +1,40 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-11-30 11:10 UTC` · pedidos=10 modernos=0 biblioteca=0 youtube=1
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (95): al video le falta el final: dura N min y el audio N
+     conservados (10): el video dura N min y se esperaban ~N
+     conservados (2): el video dura N s: demasiado corto para un libro
+  ✅ Borrados 369 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+  📺 A subir a YouTube: 0 (de 0 pendientes)
+  🔎 Canal: 1394 videos públicos leídos para evitar repetidos.
+  ✅ Subidos 0 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    ✓ agregado a la lista "Full audiobooks in English"
+  ⚠️  1 fallaron:
+     · the-philippine-islands-1493-1898-volume-26-of-55-1636-explorations-by-early-navi: The request metadata specifies invalid video keywords.
+  ✅ Subidos 59 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ a-farewell-to-arms → IwyM8LLM9hE
+    ✓ el-libro-de-las-mil-noches-y-una-noche-tomo-8 → W8Au1EHF6ic
+    ✓ nuestra-senora-de-paris-tomo-1-de-2-tomo-1 → YhkoIF9LT5Y
+  ✅ 59 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-11-30 04:18 UTC` · pedidos=10 modernos=0 biblioteca=0 youtube=1
 
 - ✅ **Pedidos de títulos**
@@ -1252,41 +1287,5 @@
     ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
   ⚠️  1 fallaron.
   ✅ 102 miniaturas puestas · quedan 521.
-  ```
-
-## `2026-10-22 14:50 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-     ✓ audio es/onyx (16.5 MB, 336s)
-     ✓ audio es/nova (17.5 MB, 589s)
-     (2/8 ficha lista)
-  ✅ Tanda lista: 2 fichas generadas · 133 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: Xto1ihB_bMk → https://youtu.be/Xto1ihB_bMk
-    ✓ agregado a la lista "Resúmenes de libros de negocios y desarrollo personal"
-    (2/2)
-  ✅ Subidos 2 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (72 MB)...
-    ✓ videoId: J3thh4_Dp0I → https://youtu.be/J3thh4_Dp0I
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 28 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✗ hero-myths-legends-of-the-british-race: The user has uploaded too many thumbnails recently. Please try the request again later.
-    ✗ children-s-literature-a-textbook-of-sources-for-teachers-and-teacher-training-cl: The user has uploaded too many thumbnails recently. Please try the request again later.
-  ⚠️  148 fallaron.
-  ✅ 2 miniaturas puestas · quedan 593.
   ```
 
