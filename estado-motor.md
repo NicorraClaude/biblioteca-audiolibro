@@ -1,5 +1,36 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-11-30 04:18 UTC` · pedidos=10 modernos=0 biblioteca=0 youtube=1
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Limpieza de audios ya subidos (simulacro)**
+  ```
+     conservados (10): su video figura en más de un libro del catálogo
+     conservados (10): el video dura N min y se esperaban ~N
+     conservados (2): el video dura N s: demasiado corto para un libro
+  🧪 SIMULACRO: 464 mp3 pasan todos los controles y se borrarían. Nada se borró.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+  📺 A subir a YouTube: 0 (de 0 pendientes)
+  🔎 Canal: 1394 videos públicos leídos para evitar repetidos.
+  ✅ Subidos 0 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+  📚 Audiolibros completos a subir: 0 (de 0 pendientes)
+  ✅ Subidos 0 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+  🖼  Miniaturas pendientes: 0 · esta tanda: 0
+  ✅ 0 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-11-29 17:08 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1257,41 +1288,5 @@
     ✗ children-s-literature-a-textbook-of-sources-for-teachers-and-teacher-training-cl: The user has uploaded too many thumbnails recently. Please try the request again later.
   ⚠️  148 fallaron.
   ✅ 2 miniaturas puestas · quedan 593.
-  ```
-
-## `2026-10-21 16:49 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-     ✓ audio es/onyx (17.1 MB, 488s)
-     ✓ audio es/nova (18.2 MB, 293s)
-     (8/8 ficha lista)
-  ✅ Tanda lista: 8 fichas generadas · 125 ya estaban · ~2 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: bVH_2X6BK1E → https://youtu.be/bVH_2X6BK1E
-    ✓ agregado a la lista "Resúmenes de libros de negocios y desarrollo personal"
-    (8/8)
-  ✅ Subidos 8 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (241 MB)...
-    ✓ videoId: -EnuybVulSk → https://youtu.be/-EnuybVulSk
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 29 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✗ socialism-a-summary-and-interpretation-of-socialist-principles: The user has uploaded too many thumbnails recently. Please try the request again later.
-    ✗ from-edinburgh-to-india-burmah: The user has uploaded too many thumbnails recently. Please try the request again later.
-  ⚠️  48 fallaron.
-  ✅ 102 miniaturas puestas · quedan 566.
   ```
 
