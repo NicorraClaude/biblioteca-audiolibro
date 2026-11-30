@@ -109,13 +109,17 @@ async function main() {
   //    la grabación correcta según lo que el lector esté leyendo.
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   let versions: any[] = JSON.parse(book.audioVersions ?? "[]");
+  // Si esta versión ya tenía video en YouTube, se conserva: pisarlo con null hacía
+  // que el catálogo "olvidara" un video que sigue público en el canal.
+  const previa = versions.find((v) => v.voiceId === VOZ && v.language === DESTINO);
   versions = versions.filter((v) => !(v.voiceId === VOZ && v.language === DESTINO));
   versions.push({
     voiceId: VOZ,
     voiceName: `${VOZ === "onyx" ? "Onyx · voz masculina" : "Nova · voz femenina"} (${idioma})`,
     language: DESTINO,
-    youtubeVideoId: null,
-    youtubePublic: false,
+    youtubeVideoId: previa?.youtubeVideoId ?? null,
+    youtubePublic: previa?.youtubeVideoId ? !!previa.youtubePublic : false,
+    ...(previa?.youtubeSubidoEn ? { youtubeSubidoEn: previa.youtubeSubidoEn } : {}),
     audioUrl: url,
     durationSeconds: Math.round(body.length / 900) * 60,
     status: "ready",

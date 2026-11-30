@@ -24,17 +24,38 @@ function pick(field, a, b) {
   return b; // resto: gana el working local (es la edición más reciente)
 }
 
-// Un mp3 borrado de R2 no puede "resucitar". La regla de arriba ("gana el más
-// largo") elegiría el lado viejo, que todavía trae el audioUrl, y la ficha quedaría
-// apuntando a un archivo que ya no existe. Si CUALQUIERA de los dos lados marcó una
-// versión con audioBorradoEn, en el resultado esa versión queda sin audioUrl.
+// audioVersions se fusiona POR VERSIÓN (voz + idioma), no sólo "gana el más largo":
+//   · El video de YouTube se une: si un lado lo tiene y el elegido no, se copia.
+//     (Un checkout viejo, más largo porque aún trae el audioUrl, le ganaba a uno
+//     nuevo que ya tenía el videoId, y el video se perdía del catálogo.)
+//   · Un mp3 borrado de R2 no "resucita": si cualquiera de los dos lados marcó la
+//     versión con audioBorradoEn, queda sin audioUrl… pero SÓLO si la versión tiene
+//     video. Sin video no se anula nunca: dejaría el libro mudo.
 const lista = (v) => { try { const x = typeof v === 'string' ? JSON.parse(v) : v; return Array.isArray(x) ? x : []; } catch { return []; } };
-const claveVersion = (v) => `${v.voiceId}|${v.language ?? ''}`;
-function respetarBorrados(elegido, a, b) {
-  const borrados = new Map();
-  for (const v of [...lista(a), ...lista(b)]) if (v?.audioBorradoEn) borrados.set(claveVersion(v), v.audioBorradoEn);
-  if (!borrados.size) return elegido;
-  const out = lista(elegido).map((v) => (borrados.has(claveVersion(v)) ? { ...v, audioUrl: null, audioBorradoEn: borrados.get(claveVersion(v)) } : v));
+const claveVersion = (v) => `${v?.voiceId}|${v?.language ?? ''}`;
+function fusionarVersiones(elegido, a, b) {
+  const otros = [...lista(a), ...lista(b)].filter(Boolean);
+  let cambio = false;
+  const out = lista(elegido).map((v) => {
+    if (!v) return v;
+    const grupo = otros.filter((o) => claveVersion(o) === claveVersion(v));
+    let r = v;
+    if (!r.youtubeVideoId) {
+      const conVideo = grupo.find((o) => o.youtubeVideoId);
+      if (conVideo) {
+        r = { ...r, youtubeVideoId: conVideo.youtubeVideoId, youtubePublic: conVideo.youtubePublic ?? false };
+        if (conVideo.youtubeSubidoEn) r.youtubeSubidoEn = conVideo.youtubeSubidoEn;
+        cambio = true;
+      }
+    }
+    const borrado = grupo.find((o) => o.audioBorradoEn);
+    if (borrado && r.youtubeVideoId && (r.audioUrl || !r.audioBorradoEn)) {
+      r = { ...r, audioUrl: null, audioBorradoEn: borrado.audioBorradoEn };
+      cambio = true;
+    }
+    return r;
+  });
+  if (!cambio) return elegido;
   return typeof elegido === 'string' ? JSON.stringify(out) : out;
 }
 
@@ -43,7 +64,7 @@ function mergeBook(a, b) {
   if (!b) return a;
   const out = {};
   for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) out[k] = pick(k, a[k], b[k]);
-  if (!empty(out.audioVersions)) out.audioVersions = respetarBorrados(out.audioVersions, a.audioVersions, b.audioVersions);
+  if (!empty(out.audioVersions)) out.audioVersions = fusionarVersiones(out.audioVersions, a.audioVersions, b.audioVersions);
   return out;
 }
 

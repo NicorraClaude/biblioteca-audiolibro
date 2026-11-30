@@ -23,7 +23,10 @@ async function main() {
     let vs: any[] = [];
     try { vs = JSON.parse(r.audioVersions ?? "[]"); } catch { /* ignore */ }
     // Sin `language` la grabación es del texto original (son anteriores a esto).
-    const yaEnDestino = vs.some((v) => (v.language ?? r.language) === DESTINO && v.audioUrl);
+    // Cuenta también el video: cuando el audiolibro ya está en YouTube, el mp3 se
+    // borra de R2 (limpiar-audios-subidos.ts) y audioUrl queda en null. Sin esto,
+    // esos libros volvían a la cola y se narraban de nuevo, en bucle.
+    const yaEnDestino = vs.some((v) => (v.language ?? r.language) === DESTINO && (v.audioUrl || v.youtubeVideoId));
     if (!yaEnDestino) pendientes.push(r.slug);
   }
 

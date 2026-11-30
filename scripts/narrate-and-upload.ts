@@ -109,12 +109,16 @@ async function main() {
     // 5) Guardar: el audioUrl de R2 y, si hubo, el videoId.
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     let versions: any[] = JSON.parse(book.audioVersions ?? "[]");
+    // Si no se subió video ahora pero la versión ya tenía uno, se conserva.
+    const previa = versions.find((v) => v.voiceId === VOICE && !v.language);
     versions = versions.filter((v) => v.voiceId !== VOICE);
     versions.unshift({
       voiceId: VOICE,
       voiceName: VOICE === "onyx" ? "Onyx · voz masculina" : "Nova · voz femenina",
-      youtubeVideoId: videoId,
-      youtubePublic: videoId ? PRIVACY === "public" : false,
+      youtubeVideoId: videoId ?? previa?.youtubeVideoId ?? null,
+      youtubePublic: videoId ? PRIVACY === "public" : !!(previa?.youtubeVideoId && previa.youtubePublic),
+      // Fecha de subida: la limpieza de R2 espera 48 h desde acá antes de borrar el mp3.
+      ...(videoId ? { youtubeSubidoEn: new Date().toISOString() } : previa?.youtubeSubidoEn ? { youtubeSubidoEn: previa.youtubeSubidoEn } : {}),
       audioUrl,
       durationSeconds: mins * 60,
       status: "ready",

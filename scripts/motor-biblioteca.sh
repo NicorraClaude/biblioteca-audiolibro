@@ -127,18 +127,23 @@ if [ "$MODERNOS" != "0" ]; then
 fi
 
 # LIMPIEZA: borra de R2 los mp3 de audiolibros completos cuyo video YA está público
-# en YouTube. Va ANTES de las subidas a propósito: lo que se sube hoy se borra recién
-# en la corrida de mañana, con el video ya procesado. Cada borrado se confirma
-# contra YouTube en el momento; ante la duda, el mp3 se queda.
+# en YouTube (decisión de Nico, 30/11/2026). Resguardos, todos en el script:
+#   · sólo lo que YouTube confirma público, procesado y con duración razonable;
+#   · sólo videos subidos hace 48 h o más;
+#   · nunca un audio que esté sólo en R2;
+#   · tope por corrida (LIMPIAR_MAX), para que un error no se lleve todo de una vez.
 #   LIMPIAR_AUDIOS=simular (por defecto) → sólo cuenta y lo anota en la bitácora
 #   LIMPIAR_AUDIOS=aplicar               → borra
 #   LIMPIAR_AUDIOS=0                     → no corre
-# Corre en todas las corridas (también en la de pedidos): no depende de YOUTUBE.
+# SÓLO en el motor diario: pedidos.yml llama a este mismo script cada 2 horas con
+# YOUTUBE=0, y ahí no corre (serían 13 pasadas por día consultando a YouTube).
 LIMPIAR_AUDIOS="${LIMPIAR_AUDIOS:-simular}"
-if [ "$LIMPIAR_AUDIOS" = "aplicar" ]; then
-  APLICAR=1 run_step "Limpieza de audios ya subidos" npx tsx scripts/limpiar-audios-subidos.ts
-elif [ "$LIMPIAR_AUDIOS" != "0" ]; then
-  APLICAR=0 run_step "Limpieza de audios ya subidos (simulacro)" npx tsx scripts/limpiar-audios-subidos.ts
+if [ "$YOUTUBE" != "0" ] && [ "$LIMPIAR_AUDIOS" != "0" ] && [ "$(restante)" -gt 5 ]; then
+  if [ "$LIMPIAR_AUDIOS" = "aplicar" ]; then
+    APLICAR=1 REQ_LIMIT="${LIMPIAR_MAX:-50}" run_step "Limpieza de audios ya subidos" npx tsx scripts/limpiar-audios-subidos.ts
+  else
+    APLICAR=0 REQ_LIMIT=0 run_step "Limpieza de audios ya subidos (simulacro)" npx tsx scripts/limpiar-audios-subidos.ts
+  fi
 fi
 
 # YouTube va ANTES del catálogo, pero con TOPE DE TIEMPO: con la cuota ampliada

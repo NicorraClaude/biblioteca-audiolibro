@@ -171,7 +171,8 @@ async function main() {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       const a: any[] = JSON.parse(book.audioVersions ?? "[]");
       const i = a.findIndex((x) => x.voiceId === v.voiceId && x.audioUrl === v.audioUrl);
-      if (i >= 0) a[i] = { ...a[i], youtubeVideoId: videoId, youtubePublic: true };
+      // youtubeSubidoEn: la limpieza de R2 espera 48 h desde acá antes de borrar el mp3.
+      if (i >= 0) a[i] = { ...a[i], youtubeVideoId: videoId, youtubePublic: true, youtubeSubidoEn: new Date().toISOString() };
       await prisma.book.update({ where: { id: book.id }, data: { audioVersions: JSON.stringify(a) } });
       done++;
       enCanal.set(normalizarTitulo(meta.title), videoId);
