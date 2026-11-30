@@ -11,24 +11,30 @@
 //   2. YouTube tiene que confirmar AHORA, por su API, que el video es NUESTRO, está
 //      público, terminó de procesarse, se puede insertar y dura algo razonable
 //      respecto de lo estimado (un video cortado o vacío no pasa).
-//   3. El video tiene que tener 48 h o más de subido (youtubeSubidoEn). Los
-//      anteriores a esta regla no tienen fecha y llevan semanas en el canal.
+//   3. El video tiene que tener 20 h o más de subido (youtubeSubidoEn): lo que se
+//      subió en la corrida de ayer se borra en la de hoy. Los anteriores a esta
+//      regla no tienen fecha y llevan semanas en el canal.
 //   4. Si un mismo videoId aparece en más de una versión del catálogo, no se borra
 //      ninguna: hay libros distintos apuntando al mismo video (ej. "Treasure
 //      Island" y "La isla del tesoro") y uno de esos mp3 NO está en YouTube.
+//   3b. El video tiene que durar lo mismo que el mp3 REAL (medido por tamaño y
+//      bitrate, no la estimación del catálogo), con 5 segundos de margen. Hubo 72 videos
+//      que se subieron sin el final; su mp3 es la única copia completa y se queda.
+//      Si el mp3 no se puede medir, también se queda.
 //   5. Ante cualquier duda o error, el mp3 se queda y se reintenta otro día.
-//   6. Por defecto sólo informa. Borra únicamente con APLICAR=1, y como mucho
-//      REQ_LIMIT archivos por corrida.
+//   6. Suelto sólo informa. Borra únicamente con APLICAR=1 (así lo llama el motor
+//      diario desde que Nico lo confirmó); REQ_LIMIT pone un tope, 0 = sin tope.
 //
 // Uso:   npx tsx scripts/limpiar-audios-subidos.ts                        (simulacro)
 //        APLICAR=1 REQ_LIMIT=50 npx tsx scripts/limpiar-audios-subidos.ts (borra)
 import "dotenv/config";
 import { prisma } from "./db";
 import { r2Delete, r2Exists } from "../src/lib/r2";
+import { segundosMp3Url } from "./lib/mp3";
 
 const APLICAR = process.env.APLICAR === "1";
 const LIMIT = Number(process.env.REQ_LIMIT ?? 0) || Infinity;
-const ESPERA_MS = Number(process.env.LIMPIAR_ESPERA_HORAS ?? 48) * 3_600_000;
+const ESPERA_MS = Number(process.env.LIMPIAR_ESPERA_HORAS ?? 20) * 3_600_000;
 const HAY_R2 = !!(process.env.R2_ACCOUNT_ID && process.env.R2_ACCESS_KEY_ID && process.env.R2_SECRET_ACCESS_KEY && process.env.R2_BUCKET);
 const HAY_YT = !!(process.env.GOOGLE_REFRESH_TOKEN && process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET);
 
@@ -54,8 +60,8 @@ export function segundosISO(d: string | null | undefined): number {
 
 // ¿Este video justifica borrar el mp3? Devuelve null si sí, o el motivo si no.
 // `estimado` es la duración que anotó el narrador (una estimación por largo del
-// texto, no una medida), así que la comparación es amplia a propósito: sólo busca
-// descartar videos cortados o vacíos.
+// texto, no una medida): sirve sólo de primer filtro grueso. La comparación que
+// decide es contra `real`, la duración medida del mp3 (ver motivoPorDuracionReal).
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export function motivoParaConservar(video: any | undefined, canalPropio: string, estimado: number | null | undefined): string | null {
   if (!video) return "YouTube no devuelve el video (borrado o privado)";
@@ -66,6 +72,13 @@ export function motivoParaConservar(video: any | undefined, canalPropio: string,
   const dur = segundosISO(video.contentDetails?.duration);
   if (dur < 300) return `el video dura ${dur} s: demasiado corto para un libro`;
   if (estimado && dur < estimado * 0.6) return `el video dura ${Math.round(dur / 60)} min y se esperaban ~${Math.round(estimado / 60)}`;
+  return null;
+}
+
+// El video tiene que contener el audio ENTERO. `real` = segundos medidos del mp3.
+export function motivoPorDuracionReal(segVideo: number, real: number | null): string | null {
+  if (!real) return "no pude medir cuánto dura el mp3 real";
+  if (segVideo < real - 5) return `al video le falta el final: dura ${Math.round(segVideo / 60)} min y el audio ${Math.round(real / 60)}`;
   return null;
 }
 
@@ -122,7 +135,7 @@ async function main() {
     if ((usosDelVideo.get(c.v.youtubeVideoId) ?? 0) > 1) { conservar(c, "su video figura en más de un libro del catálogo"); return false; }
     if (c.v.youtubeSubidoEn) {
       const t = Date.parse(c.v.youtubeSubidoEn);
-      if (!Number.isFinite(t) || ahora - t < ESPERA_MS) { conservar(c, "el video se subió hace menos de 48 h", false); return false; }
+      if (!Number.isFinite(t) || ahora - t < ESPERA_MS) { conservar(c, "el video se subió hace menos de 20 h", false); return false; }
     }
     return true;
   });
@@ -134,11 +147,14 @@ async function main() {
   }
 
   const { canal, videos } = await consultarYouTube([...new Set(porConsultar.map((c) => c.v.youtubeVideoId))]);
-  const aBorrar = porConsultar.filter((c) => {
-    const motivo = motivoParaConservar(videos.get(c.v.youtubeVideoId), canal, c.v.durationSeconds);
-    if (motivo) { conservar(c, motivo); return false; }
-    return true;
-  });
+  const aBorrar: Cand[] = [];
+  for (const c of porConsultar) {
+    const video = videos.get(c.v.youtubeVideoId);
+    let motivo = motivoParaConservar(video, canal, c.v.durationSeconds);
+    // Sólo se mide el mp3 de los que pasaron todo lo demás (es un pedido a R2 por archivo).
+    if (!motivo) motivo = motivoPorDuracionReal(segundosISO(video.contentDetails?.duration), await segundosMp3Url(c.v.audioUrl));
+    if (motivo) conservar(c, motivo); else aBorrar.push(c);
+  }
 
   let borrados = 0, fallos = 0;
   const tocados = new Set<string>();

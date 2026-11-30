@@ -1,9 +1,15 @@
-// Sube a YouTube los AUDIOLIBROS COMPLETOS en español (Capa 1, dominio público).
+// Sube a YouTube los AUDIOLIBROS COMPLETOS (Capa 1, dominio público), en español
+// y en inglés.
 // Son videos de varias horas: tapa fija + audio entero. Es el contenido con más
 // tiempo de reproducción del canal y el que YouTube más recomienda.
 //
 // Reglas (las mismas que los resúmenes, por algo):
-//   · Solo español. El canal es hispanohablante.
+//   · Español primero, después inglés (decisión de Nico, 30/11/2026: todo audio
+//     narrado tiene que terminar en YouTube, que es la única vía de monetización;
+//     el mp3 propio se borra una vez que el video está público). Los videos en
+//     inglés llevan título y descripción en inglés y van a su propia lista.
+//   · Los tomos de obras en varios volúmenes también se suben, con el número de
+//     tomo en el título para que no se confundan entre sí.
 //   · Solo dominio público (Capa 1). Nunca un libro con copyright.
 //   · Solo narración propia (voces onyx/nova). Las grabaciones de LibriVox son de
 //     otras personas: quedan en la ficha, no se re-publican en nuestro canal.
@@ -18,6 +24,7 @@ import { makeVideo } from "./lib/video";
 import { uploadVideo, titulosPublicados, normalizarTitulo, asegurarPlaylist, agregarAPlaylist } from "./lib/youtube";
 import { tituloEspanol } from "./lib/titulo-es";
 import { r2GetText, r2Put } from "../src/lib/r2";
+import { segundosMp3Archivo } from "./lib/mp3";
 import { mkdtemp, rm, stat } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
@@ -34,9 +41,16 @@ const SOLO_SLUGS = (process.env.SOLO_SLUGS ?? "").split(",").map((s) => s.trim()
 const SITE = "https://biblioteca-audiolibros.vercel.app";
 const REGISTRO = "youtube/subidos.json";
 const PLAYLIST = {
-  titulo: "Audiolibros completos en español",
-  descripcion: "Libros enteros narrados en español, gratis y sin registro. Obras de dominio público. También en texto y audio en " + SITE,
+  es: {
+    titulo: "Audiolibros completos en español",
+    descripcion: "Libros enteros narrados en español, gratis y sin registro. Obras de dominio público. También en texto y audio en " + SITE,
+  },
+  en: {
+    titulo: "Full audiobooks in English",
+    descripcion: "Complete public-domain books narrated in English, free and with no sign-up. Text and audio also at " + SITE,
+  },
 };
+type Idioma = "es" | "en";
 
 const s3 = new S3Client({
   region: "auto",
@@ -58,15 +72,52 @@ function keyFromUrl(url: string): string {
   return url.startsWith(pub) ? url.slice(pub.length + 1) : url;
 }
 
-// La versión narrada por nosotros, en español, que todavía no tiene video.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-function versionParaSubir(book: any): any | null {
+export const idiomaDe = (v: any, book: any): string => v.language ?? book.language;
+
+// La versión narrada por nosotros que todavía no tiene video. Si el libro tiene
+// pendientes en los dos idiomas, primero la de español (la otra va en otra corrida).
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export function versionParaSubir(book: any, idioma?: Idioma): any | null {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   let a: any[]; try { a = JSON.parse(book.audioVersions ?? "[]"); } catch { return null; }
-  return a.find((v) =>
-    v.status === "ready" && v.audioUrl?.startsWith("http") &&
-    (v.language ?? book.language) === "es" &&
+  if (!Array.isArray(a)) return null;
+  const sirve = (l: Idioma) => a.find((v) =>
+    v && v.status === "ready" && typeof v.audioUrl === "string" && v.audioUrl.startsWith("http") &&
+    idiomaDe(v, book) === l &&
     ["onyx", "nova"].includes(v.voiceId) && !v.youtubeVideoId) ?? null;
+  if (idioma) return sirve(idioma);
+  return sirve("es") ?? sirve("en");
+}
+
+// Clave del registro durable. La de español es la histórica (sin sufijo): cambiarla
+// haría que los 500 videos ya subidos parecieran pendientes.
+export const claveRegistro = (slug: string, idioma: string) =>
+  idioma === "es" ? `${slug}:completo` : `${slug}:completo:${idioma}`;
+
+// Número de tomo si el título lo trae ("Oliver Twist, Vol. 2 (of 3)" → "2").
+export function numeroDeTomo(titulo: string): string | null {
+  return titulo.match(/\b(?:vol\.?|volume|volumen|tomo)\s*(\d{1,3})/i)?.[1] ?? null;
+}
+
+// El catálogo guarda algunos tomos con el número dos veces ("Oliver Twist, Vol. 2
+// (of 3) - Tomo 2"): para el video se saca la repetición. En inglés, además, el
+// "- Tomo N" que agrega el catálogo pasa a ", Vol. N".
+export function sinTomoRepetido(titulo: string, idioma: Idioma): string {
+  let t = titulo;
+  const fin = t.match(/^(.*?)\s+-\s+Tomo\s+0*(\d{1,3})$/i);
+  if (fin && Number(numeroDeTomo(fin[1]) ?? NaN) === Number(fin[2])) t = fin[1].trim();
+  if (idioma === "en") t = t.replace(/\s+-\s+Tomo\s+0*(\d{1,3})$/i, ", Vol. $1");
+  return t;
+}
+
+// El título para el video no puede perder el tomo: sin él, los tres tomos de una
+// obra tendrían el mismo título y el control de repetidos anotaría el video del
+// tomo 1 en los otros dos.
+export function conTomo(titulo: string, tituloCatalogo: string, idioma: Idioma): string {
+  const n = numeroDeTomo(tituloCatalogo);
+  if (!n || Number(numeroDeTomo(titulo) ?? NaN) === Number(n)) return titulo;
+  return `${titulo}, ${idioma === "es" ? "Tomo" : "Vol."} ${n}`;
 }
 
 function horas(seg: number | null | undefined): string {
@@ -75,11 +126,48 @@ function horas(seg: number | null | undefined): string {
   return h ? `${h} h ${m} min` : `${m} min`;
 }
 
+// Recorta un título a `max` caracteres conservando el número de tomo al final.
+export function recortarSinPerderTomo(titulo: string, max: number, idioma: Idioma): string {
+  if (titulo.length <= max) return titulo;
+  const n = numeroDeTomo(titulo);
+  if (!n) return titulo.slice(0, max);
+  const cola = `… ${idioma === "es" ? "Tomo" : "Vol."} ${n}`;
+  const base = titulo.replace(/[\s,;:([-]*\b(?:vol\.?|volume|volumen|tomo)\s*\d{1,3}.*$/i, "");
+  return base.slice(0, max - cola.length).trimEnd() + cola;
+}
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export function metadataEn(book: any, dur: number | null) {
+  const d = horas(dur);
+  const titulo = sinTomoRepetido(book.title, "en");
+  // El sufijo es lo que distingue este video del de español del mismo libro: si el
+  // título es largo se recorta el título, nunca el sufijo.
+  const sufijo = ` — Full Audiobook in English · ${book.author}`.slice(0, 60);
+  const title = recortarSinPerderTomo(titulo, 100 - sufijo.length, "en") + sufijo;
+  const description = [
+    `${titulo}, by ${book.author}. Full audiobook${d ? `, ${d}` : ""}.`,
+    ``,
+    `Public-domain work, narrated with a synthetic voice. Free, no sign-up, uncut.`,
+    ``,
+    `📖 Full text and more audiobooks: ${SITE}/libro/${book.slug}`,
+    ``,
+    `#audiobook #fullaudiobook #classics #literature #publicdomain`,
+  ].join("\n");
+  const tags = ["audiobook", "full audiobook", "audiobook in english", "literature", "classics", "public domain", book.title, book.author].slice(0, 15);
+  return { title, description, tags };
+}
+
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 function metadata(book: any, es: { titulo: string; autor: string }, dur: number | null) {
   const d = horas(dur);
   const original = es.titulo !== book.title ? ` (título original: ${book.title})` : "";
-  const title = `${es.titulo} — Audiolibro completo en español · ${es.autor}`.slice(0, 100);
+  // Sin tomo, el título sale igual que siempre (los ~500 ya subidos no cambian).
+  // Con tomo, se recorta el nombre y no el número: si no, dos tomos de un título
+  // largo quedarían iguales y uno se anotaría con el video del otro.
+  const largo = `${es.titulo} — Audiolibro completo en español · ${es.autor}`;
+  const title = largo.length > 100 && numeroDeTomo(es.titulo)
+    ? recortarSinPerderTomo(es.titulo, 100 - " — Audiolibro completo".length, "es") + " — Audiolibro completo"
+    : largo.slice(0, 100);
   const description = [
     `${es.titulo}, de ${es.autor}${original}. Audiolibro completo${d ? `, ${d}` : ""}.`,
     ``,
@@ -107,17 +195,24 @@ async function main() {
   // Lo que el registro ya tiene vuelve al catálogo (por si un guardado se perdió).
   let recuperados = 0;
   for (const b of all) {
-    const id = registro[`${b.slug}:completo`];
-    const v = versionParaSubir(b);
-    if (!id || !v) continue;
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const a: any[] = JSON.parse(b.audioVersions ?? "[]");
-    const i = a.findIndex((x) => x.voiceId === v.voiceId && x.audioUrl === v.audioUrl);
-    if (i < 0) continue;
-    a[i] = { ...a[i], youtubeVideoId: id, youtubePublic: true };
-    b.audioVersions = JSON.stringify(a);
-    await prisma.book.update({ where: { id: b.id }, data: { audioVersions: b.audioVersions } });
-    recuperados++;
+    // Cada idioma tiene su propia clave: el video en español de un libro nunca
+    // puede quedar anotado en su versión en inglés (ni al revés).
+    for (const idioma of ["es", "en"] as Idioma[]) {
+      const id = registro[claveRegistro(b.slug, idioma)];
+      const v = versionParaSubir(b, idioma);
+      if (!id || !v) continue;
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      const a: any[] = JSON.parse(b.audioVersions ?? "[]");
+      // La clave no distingue voces: si otra versión ya tiene ese video (ej. Don
+      // Quijote, onyx subido y nova no), el video es de la otra, no de ésta.
+      if (a.some((x) => x?.youtubeVideoId === id)) continue;
+      const i = a.findIndex((x) => x.voiceId === v.voiceId && x.audioUrl === v.audioUrl);
+      if (i < 0) continue;
+      a[i] = { ...a[i], youtubeVideoId: id, youtubePublic: true };
+      b.audioVersions = JSON.stringify(a);
+      await prisma.book.update({ where: { id: b.id }, data: { audioVersions: b.audioVersions } });
+      recuperados++;
+    }
   }
   if (recuperados) console.log(`↺ ${recuperados} videoId(s) recuperados del registro de R2.`);
 
@@ -125,28 +220,35 @@ async function main() {
   // que ya tienen el resumen en YouTube: así el canal ofrece las dos piezas juntas.
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const conResumen = (b: any) => { try { return JSON.parse(b.summary ?? "{}").es?.resumen?.youtubeVideoId ? 1 : 0; } catch { return 0; } };
-  const esTomo = (b: { title: string }) => /\b(vol\.?|volume|tomo)\s*\d/i.test(b.title);
-  const listos = all.filter((b) => !esTomo(b) && versionParaSubir(b));
-  listos.sort((a, b) => conResumen(b) - conResumen(a) || (b.downloadCount ?? 0) - (a.downloadCount ?? 0));
+  const listos = all.filter((b) => versionParaSubir(b));
+  // Español primero (es el público del canal); dentro de cada idioma, lo de siempre.
+  const esIngles = (b: (typeof all)[number]) => (idiomaDe(versionParaSubir(b), b) === "en" ? 1 : 0);
+  listos.sort((a, b) => esIngles(a) - esIngles(b) || conResumen(b) - conResumen(a) || (b.downloadCount ?? 0) - (a.downloadCount ?? 0));
   const elegibles = SOLO_SLUGS.length ? listos.filter((b) => SOLO_SLUGS.includes(b.slug)) : listos;
   const pend = elegibles.slice(0, LIMIT);
   console.log(`\n📚 Audiolibros completos a subir: ${pend.length} (de ${listos.length} pendientes)\n`);
 
   const enCanal = SIMULAR ? new Map<string, string>() : await titulosPublicados();
-  let done = 0, cuotaAgotada = false;
+  let done = 0, anotados = 0, cuotaAgotada = false;
   const errores: string[] = [];
 
   for (const book of pend) {
     if (MAX_MS && Date.now() - INICIO > MAX_MS) { console.log(`\n⏱  Tope de ${MAX_MS / 60_000} min alcanzado.`); break; }
     const v = versionParaSubir(book);
     if (!v) continue;
-    const es = await tituloEspanol(book);
-    const meta = metadata(book, es, v.durationSeconds);
-    console.log(`\n→ ${book.slug} [${v.voiceId}] ${horas(v.durationSeconds)}`);
+    const idioma: Idioma = idiomaDe(v, book) === "en" ? "en" : "es";
+    const clave = claveRegistro(book.slug, idioma);
+    let meta;
+    if (idioma === "en") meta = metadataEn(book, v.durationSeconds);
+    else {
+      const es = await tituloEspanol(book);
+      meta = metadata(book, { ...es, titulo: conTomo(sinTomoRepetido(es.titulo, "es"), book.title, "es") }, v.durationSeconds);
+    }
+    console.log(`\n→ ${book.slug} [${v.voiceId}/${idioma}] ${horas(v.durationSeconds)}`);
     if (SIMULAR) { console.log(`  [simulación] ${meta.title}\n${meta.description.split("\n").map((l) => "    | " + l).join("\n")}`); done++; continue; }
 
     const ya = enCanal.get(normalizarTitulo(meta.title));
-    if (ya) { console.log(`  ⏭️  ya está en el canal (${ya}): lo anoto y sigo.`); registro[`${book.slug}:completo`] = ya; await r2Put(REGISTRO, JSON.stringify(registro, null, 1), "application/json"); continue; }
+    if (ya) { console.log(`  ⏭️  ya está en el canal (${ya}): lo anoto y sigo.`); registro[clave] = ya; await r2Put(REGISTRO, JSON.stringify(registro, null, 1), "application/json"); anotados++; continue; }
 
     const dir = await mkdtemp(path.join(tmpdir(), "ytlib-"));
     const audioPath = path.join(dir, "audio.mp3");
@@ -155,12 +257,17 @@ async function main() {
       console.log("  · descargando audio de R2...");
       await downloadFromR2(keyFromUrl(v.audioUrl), audioPath);
       console.log("  · armando mp4 (tapa + audio largo)...");
-      await makeVideo({ coverUrl: book.coverImageUrl, slug: book.slug, audioPath, outPath: videoPath, largo: true, duracionSegundos: v.durationSeconds });
+      // La duración se MIDE del archivo. La del catálogo es una estimación por largo
+      // del texto y makeVideo la usa de tope: cuando el audio real era más largo, el
+      // video perdía el final. Si no se puede medir, no se sube (mejor pendiente que cortado).
+      const real = await segundosMp3Archivo(audioPath);
+      if (!real) throw new Error("no pude medir la duración real del mp3: no lo subo para no cortarlo");
+      await makeVideo({ coverUrl: book.coverImageUrl, slug: book.slug, audioPath, outPath: videoPath, largo: true, duracionSegundos: real + 2 });
       console.log(`  · subiendo (${((await stat(videoPath)).size / 1024 / 1024).toFixed(0)} MB)...`);
-      const videoId = await uploadVideo({ videoPath, title: meta.title, description: meta.description, tags: meta.tags, language: "es", privacyStatus: "public" });
+      const videoId = await uploadVideo({ videoPath, title: meta.title, description: meta.description, tags: meta.tags, language: idioma, privacyStatus: "public" });
       console.log(`  ✓ videoId: ${videoId} → https://youtu.be/${videoId}`);
 
-      registro[`${book.slug}:completo`] = videoId;
+      registro[clave] = videoId;
       try {
         await r2Put(REGISTRO, JSON.stringify(registro, null, 1), "application/json");
       } catch (e) {
@@ -171,12 +278,13 @@ async function main() {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       const a: any[] = JSON.parse(book.audioVersions ?? "[]");
       const i = a.findIndex((x) => x.voiceId === v.voiceId && x.audioUrl === v.audioUrl);
-      // youtubeSubidoEn: la limpieza de R2 espera 48 h desde acá antes de borrar el mp3.
-      if (i >= 0) a[i] = { ...a[i], youtubeVideoId: videoId, youtubePublic: true, youtubeSubidoEn: new Date().toISOString() };
+      // youtubeSubidoEn: la limpieza de R2 espera 20 h desde acá antes de borrar el mp3.
+      // durationSeconds pasa a ser la duración medida (antes era la estimada).
+      if (i >= 0) a[i] = { ...a[i], durationSeconds: real, youtubeVideoId: videoId, youtubePublic: true, youtubeSubidoEn: new Date().toISOString() };
       await prisma.book.update({ where: { id: book.id }, data: { audioVersions: JSON.stringify(a) } });
       done++;
       enCanal.set(normalizarTitulo(meta.title), videoId);
-      try { await agregarAPlaylist(await asegurarPlaylist(PLAYLIST.titulo, PLAYLIST.descripcion), videoId); console.log("  ✓ agregado a la lista de audiolibros completos"); }
+      try { await agregarAPlaylist(await asegurarPlaylist(PLAYLIST[idioma].titulo, PLAYLIST[idioma].descripcion), videoId); console.log(`  ✓ agregado a la lista "${PLAYLIST[idioma].titulo}"`); }
       catch (e) { console.error(`  ⚠️  no pude agregarlo a la lista: ${(e as Error).message}`); }
       await sleep(300);
     } catch (e) {
@@ -191,8 +299,11 @@ async function main() {
     if (cuotaAgotada) break;
   }
   if (errores.length) { console.error(`\n⚠️  ${errores.length} fallaron:`); for (const e of errores) console.error(`   · ${e}`); }
-  if (pend.length > 0 && done === 0 && !cuotaAgotada && !errores.length) { console.error("\n✗ Había para subir y no entró ninguno."); process.exit(1); }
+  if (pend.length > 0 && done === 0 && anotados === 0 && !cuotaAgotada && !errores.length) { console.error("\n✗ Había para subir y no entró ninguno."); process.exit(1); }
   console.log(`\n✅ Subidos ${done} audiolibros completos${cuotaAgotada ? " · techo de cuota" : ""}.\n`);
 }
 
-main().catch((e) => { console.error(e); process.exit(1); }).finally(() => prisma.$disconnect());
+// Sólo corre si se lo llama directo (las pruebas importan las funciones sin ejecutar).
+if (process.argv[1]?.endsWith("upload-audiolibros-youtube.ts")) {
+  main().catch((e) => { console.error(e); process.exit(1); }).finally(() => prisma.$disconnect());
+}

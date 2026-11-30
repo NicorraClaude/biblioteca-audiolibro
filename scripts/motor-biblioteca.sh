@@ -73,7 +73,7 @@ tope() {
   [ "$queda" -lt "$pedido" ] && echo "$queda" || echo "$pedido"
 }
 
-echo "▶ Motor: pedidos=$PEDIDOS · modernos=$MODERNOS · biblioteca=$BIBLIOTECA · youtube=$YOUTUBE · libros=${YT_LIBROS:-30} · presupuesto=${TOTAL_MIN}min"
+echo "▶ Motor: pedidos=$PEDIDOS · modernos=$MODERNOS · biblioteca=$BIBLIOTECA · youtube=$YOUTUBE · libros=${YT_LIBROS:-60} · presupuesto=${TOTAL_MIN}min"
 
 # Cada etapa es independiente: que una falle no debe tirar abajo las otras ni
 # impedir que el catálogo se snapshotee y deploye con lo que sí salió bien.
@@ -129,18 +129,19 @@ fi
 # LIMPIEZA: borra de R2 los mp3 de audiolibros completos cuyo video YA está público
 # en YouTube (decisión de Nico, 30/11/2026). Resguardos, todos en el script:
 #   · sólo lo que YouTube confirma público, procesado y con duración razonable;
-#   · sólo videos subidos hace 48 h o más;
-#   · nunca un audio que esté sólo en R2;
-#   · tope por corrida (LIMPIAR_MAX), para que un error no se lleve todo de una vez.
-#   LIMPIAR_AUDIOS=simular (por defecto) → sólo cuenta y lo anota en la bitácora
-#   LIMPIAR_AUDIOS=aplicar               → borra
+#   · sólo videos subidos hace 20 h o más (o sea: lo de ayer se borra hoy);
+#   · nunca un audio que esté sólo en R2.
+# Nico confirmó el borrado real y sin tope diario el 30/11/2026 ("borralo de una"),
+# después de ver el simulacro (464 audios). LIMPIAR_MAX=0 es sin tope.
+#   LIMPIAR_AUDIOS=aplicar (por defecto) → borra
+#   LIMPIAR_AUDIOS=simular               → sólo cuenta y lo anota en la bitácora
 #   LIMPIAR_AUDIOS=0                     → no corre
 # SÓLO en el motor diario: pedidos.yml llama a este mismo script cada 2 horas con
 # YOUTUBE=0, y ahí no corre (serían 13 pasadas por día consultando a YouTube).
-LIMPIAR_AUDIOS="${LIMPIAR_AUDIOS:-simular}"
+LIMPIAR_AUDIOS="${LIMPIAR_AUDIOS:-aplicar}"
 if [ "$YOUTUBE" != "0" ] && [ "$LIMPIAR_AUDIOS" != "0" ] && [ "$(restante)" -gt 5 ]; then
   if [ "$LIMPIAR_AUDIOS" = "aplicar" ]; then
-    APLICAR=1 REQ_LIMIT="${LIMPIAR_MAX:-50}" run_step "Limpieza de audios ya subidos" npx tsx scripts/limpiar-audios-subidos.ts
+    APLICAR=1 REQ_LIMIT="${LIMPIAR_MAX:-0}" run_step "Limpieza de audios ya subidos" npx tsx scripts/limpiar-audios-subidos.ts
   else
     APLICAR=0 REQ_LIMIT=0 run_step "Limpieza de audios ya subidos (simulacro)" npx tsx scripts/limpiar-audios-subidos.ts
   fi
@@ -164,8 +165,8 @@ fi
 # 336 libros narrados esperando. 10 por corrida tardaban 35 min, o sea que entran
 # muchos más; el techo real lo pone la cuota de YouTube y el uploader corta solo
 # cuando se agota.
-if [ "${YT_LIBROS:-30}" != "0" ] && [ "$(restante)" -gt 10 ]; then
-  YT_LIBROS_MIN="$(tope "${YT_LIBROS_MIN:-200}")" REQ_LIMIT="${YT_LIBROS:-30}" \
+if [ "${YT_LIBROS:-60}" != "0" ] && [ "$(restante)" -gt 10 ]; then
+  YT_LIBROS_MIN="$(tope "${YT_LIBROS_MIN:-150}")" REQ_LIMIT="${YT_LIBROS:-60}" \
     run_step "Audiolibros completos a YouTube" npx tsx scripts/upload-audiolibros-youtube.ts
 fi
 

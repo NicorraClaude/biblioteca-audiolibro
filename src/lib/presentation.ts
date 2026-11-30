@@ -126,7 +126,9 @@ export function paraTarjeta(book: Book): Book {
 export function getPlayableTrack(book: Book): PlayableTrack | null {
   // (Desde el 30/11/2026 el libro completo va primero por YouTube si el video ya
   // está público: es lo que monetiza. El mp3 es el puente hasta que sube.)
-  const yt = book.audioVersions.find((v) => v.youtubeVideoId && v.youtubePublic);
+  // Si hay video en los dos idiomas, primero el de español (el sitio es en español).
+  const conVideo = book.audioVersions.filter((v) => v.youtubeVideoId && v.youtubePublic);
+  const yt = conVideo.find((v) => (v.language ?? book.language) === "es") ?? conVideo[0];
   if (yt?.youtubeVideoId) {
     return { title: book.title, author: book.author, slug: book.slug, kind: "youtube", src: yt.youtubeVideoId, cover: book.coverImageUrl };
   }

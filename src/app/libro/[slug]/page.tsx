@@ -129,12 +129,14 @@ export default async function BookPage({
     ]),
     faqFicha(book),
   ];
-  const videoCompleto = book.audioVersions.find((v) => v.youtubeVideoId && v.youtubePublic);
+  const videosCompletos = book.audioVersions.filter((v) => v.youtubeVideoId && v.youtubePublic);
+  const videoCompleto = videosCompletos.find((v) => (v.language ?? book.language) === "es") ?? videosCompletos[0];
+  const videoEnIngles = !!videoCompleto && (videoCompleto.language ?? book.language) === "en";
   const videoResumen = book.summary?.es?.resumen?.youtubeVideoId;
   if (videoCompleto?.youtubeVideoId) {
     jsonLdExtra.push(videoJsonLd({
       videoId: videoCompleto.youtubeVideoId,
-      nombre: `${book.title} — Audiolibro completo en español`,
+      nombre: `${book.title} — Audiolibro completo en ${videoEnIngles ? "inglés" : "español"}`,
       descripcion: sin?.text ?? book.description,
       fecha: book.publishedAt,
       duracionSegundos: videoCompleto.durationSeconds,
