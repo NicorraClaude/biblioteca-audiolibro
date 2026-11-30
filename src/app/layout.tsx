@@ -7,12 +7,15 @@ import "./globals.css";
 // Las tipografías viven dentro del proyecto (src/app/fonts) y NO se bajan de
 // Google al publicar: cuando Google Fonts fallaba, se caía el deploy entero.
 // Los archivos "-ext" cubren letras de otros idiomas (ő, ł, č…) y el navegador
-// sólo los baja si la página las usa (para eso es el unicode-range).
+// sólo los baja si la página las usa (para eso es el unicode-range). En
+// globals.css van ANTES que la fuente principal y sin fuente de respaldo propia;
+// si no, el respaldo de la principal les gana y nunca se usan.
 const fraunces = localFont({
   src: "./fonts/fraunces-latin-wght-normal.woff2",
   variable: "--font-fraunces",
   weight: "100 900",
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 const frauncesExt = localFont({
   src: "./fonts/fraunces-latin-ext-wght-normal.woff2",
@@ -20,6 +23,7 @@ const frauncesExt = localFont({
   weight: "100 900",
   display: "swap",
   preload: false,
+  adjustFontFallback: false,
   // next/font exige el valor escrito acá mismo (no acepta una constante).
   declarations: [
     {
@@ -41,6 +45,7 @@ const interExt = localFont({
   weight: "100 900",
   display: "swap",
   preload: false,
+  adjustFontFallback: false,
   // next/font exige el valor escrito acá mismo (no acepta una constante).
   declarations: [
     {
