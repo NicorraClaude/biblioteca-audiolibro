@@ -1,5 +1,45 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-11-30 21:52 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (95): al video le falta el final: dura N min y el audio N
+     conservados (10): el video dura N min y se esperaban ~N
+     conservados (2): el video dura N s: demasiado corto para un libro
+  ✅ Borrados 0 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+  📺 A subir a YouTube: 0 (de 0 pendientes)
+  🔎 Canal: 1442 videos públicos leídos para evitar repetidos.
+  ✅ Subidos 0 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+     · the-empty-house-and-other-ghost-stories: The user has exceeded the number of videos they may upload.
+     · a-honeymoon-in-space: The user has exceeded the number of videos they may upload.
+     · the-souls-of-black-folk: The user has exceeded the number of videos they may upload.
+  ✅ Subidos 43 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✗ robert-orange-being-a-continuation-of-the-history-of-robert-orange: The request cannot be completed because you have exceeded your <a href="/youtube/data/getting-started#quota">quota</a>.
+    ⏸  Cuota agotada, corto acá.
+  ⚠️  1 fallaron.
+  ✅ 31 miniaturas puestas · quedan 12.
+  ```
+
 ## `2026-11-30 11:10 UTC` · pedidos=10 modernos=0 biblioteca=0 youtube=1
 
 - ✅ **Pedidos de títulos**
@@ -1254,38 +1294,5 @@
     ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
   ⚠️  1 fallaron.
   ✅ 0 miniaturas puestas · quedan 558.
-  ```
-
-## `2026-10-23 14:00 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-  📺 A subir a YouTube: 0 (de 0 pendientes)
-  🔎 Canal: 1080 videos públicos leídos para evitar repetidos.
-  ✅ Subidos 0 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (214 MB)...
-    ✓ videoId: Hr_gFZzGLKg → https://youtu.be/Hr_gFZzGLKg
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 29 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✗ the-choctaw-freedmen-and-the-story-of-oak-hill-industrial-academy: The user has uploaded too many thumbnails recently. Please try the request again later.
-    ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
-  ⚠️  1 fallaron.
-  ✅ 102 miniaturas puestas · quedan 521.
   ```
 
