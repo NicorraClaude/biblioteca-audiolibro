@@ -1,15 +1,55 @@
 import type { Metadata } from "next";
-import { Fraunces, Inter } from "next/font/google";
+import localFont from "next/font/local";
 import Link from "next/link";
 import { PlayerProvider } from "@/components/player/Player";
 import "./globals.css";
 
-const fraunces = Fraunces({
-  subsets: ["latin"],
+// Las tipografías viven dentro del proyecto (src/app/fonts) y NO se bajan de
+// Google al publicar: cuando Google Fonts fallaba, se caía el deploy entero.
+// Los archivos "-ext" cubren letras de otros idiomas (ő, ł, č…) y el navegador
+// sólo los baja si la página las usa (para eso es el unicode-range).
+const fraunces = localFont({
+  src: "./fonts/fraunces-latin-wght-normal.woff2",
   variable: "--font-fraunces",
-  weight: ["400", "500", "600", "700", "900"],
+  weight: "100 900",
+  display: "swap",
 });
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+const frauncesExt = localFont({
+  src: "./fonts/fraunces-latin-ext-wght-normal.woff2",
+  variable: "--font-fraunces-ext",
+  weight: "100 900",
+  display: "swap",
+  preload: false,
+  // next/font exige el valor escrito acá mismo (no acepta una constante).
+  declarations: [
+    {
+      prop: "unicode-range",
+      value:
+        "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+    },
+  ],
+});
+const inter = localFont({
+  src: "./fonts/inter-latin-wght-normal.woff2",
+  variable: "--font-inter",
+  weight: "100 900",
+  display: "swap",
+});
+const interExt = localFont({
+  src: "./fonts/inter-latin-ext-wght-normal.woff2",
+  variable: "--font-inter-ext",
+  weight: "100 900",
+  display: "swap",
+  preload: false,
+  // next/font exige el valor escrito acá mismo (no acepta una constante).
+  declarations: [
+    {
+      prop: "unicode-range",
+      value:
+        "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+    },
+  ],
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://biblioteca-audiolibros.vercel.app"),
@@ -40,7 +80,7 @@ export default function RootLayout({
   return (
     <html
       lang="es"
-      className={`${fraunces.variable} ${inter.variable} h-full`}
+      className={`${fraunces.variable} ${frauncesExt.variable} ${inter.variable} ${interExt.variable} h-full`}
     >
       <body className="flex min-h-full flex-col bg-paper font-sans text-ink antialiased">
        <PlayerProvider>
