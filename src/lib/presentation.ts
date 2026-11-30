@@ -120,8 +120,9 @@ export function paraTarjeta(book: Book): Book {
 }
 
 // Devuelve cómo reproducir el audio PROPIO de un libro (mp3 o YouTube público),
-// o null si todavía no tiene. Prioriza el mp3: es el único que sigue sonando con
-// el teléfono bloqueado (YouTube bloquea el segundo plano fuera de Premium).
+// o null si todavía no tiene. Prioriza YouTube cuando el video ya está público (es
+// lo que monetiza); el mp3 es el puente hasta que sube. Costo conocido: el embed de
+// YouTube no sigue sonando con el teléfono bloqueado (salvo con Premium).
 export function getPlayableTrack(book: Book): PlayableTrack | null {
   // (Desde el 30/11/2026 el libro completo va primero por YouTube si el video ya
   // está público: es lo que monetiza. El mp3 es el puente hasta que sube.)
