@@ -120,12 +120,12 @@ export function BookContent({ book }: { book: Book }) {
   let ytId: string | null = null;
   if (tab === "libro") {
     const v = book.audioVersions.find((x) => x.voiceId === vozEfectiva && idiomaDe(x) === libroLang && ((x.youtubeVideoId && x.youtubePublic) || (x.audioUrl && x.status === "ready")));
-    // Preferimos el mp3 propio sobre el embed de YouTube: el <audio> sigue sonando
-    // con el teléfono bloqueado (Media Session), el iframe de YouTube no.
+    // YouTube primero cuando el video ya está público (es lo que monetiza); el mp3
+    // propio queda sólo como puente hasta que sube, y después se borra de R2.
     if (v)
-      track = v.audioUrl && v.status === "ready"
-        ? { title: book.title, author: book.author, slug: book.slug, kind: "audio", src: v.audioUrl, cover: book.coverImageUrl }
-        : { title: book.title, author: book.author, slug: book.slug, kind: "youtube", src: v.youtubeVideoId!, cover: book.coverImageUrl };
+      track = v.youtubeVideoId && v.youtubePublic
+        ? { title: book.title, author: book.author, slug: book.slug, kind: "youtube", src: v.youtubeVideoId, cover: book.coverImageUrl }
+        : { title: book.title, author: book.author, slug: book.slug, kind: "audio", src: v.audioUrl!, cover: book.coverImageUrl };
     if (v?.youtubeVideoId && v.youtubePublic) ytId = v.youtubeVideoId;
   } else if (tab === "sinopsis") {
     const e = book.summary?.[activeLang]?.sinopsis;

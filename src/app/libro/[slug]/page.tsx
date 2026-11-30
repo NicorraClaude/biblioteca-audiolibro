@@ -96,18 +96,19 @@ export default async function BookPage({
     genre: book.categories,
     publisher: { "@type": "Organization", name: "Biblioteca Abierta" },
   };
-  if (audioVersion?.audioUrl) {
+  // YouTube primero: es donde queda el audio definitivo (el mp3 se borra al subir).
+  if (audioVersion?.youtubeVideoId && audioVersion.youtubePublic) {
+    jsonLd.associatedMedia = {
+      "@type": "VideoObject",
+      contentUrl: `https://www.youtube.com/watch?v=${audioVersion.youtubeVideoId}`,
+      embedUrl: `https://www.youtube.com/embed/${audioVersion.youtubeVideoId}`,
+    };
+  } else if (audioVersion?.audioUrl) {
     jsonLd.associatedMedia = {
       "@type": "AudioObject",
       contentUrl: audioVersion.audioUrl,
       encodingFormat: "audio/mpeg",
       duration: audioVersion.durationSeconds ? `PT${audioVersion.durationSeconds}S` : undefined,
-    };
-  } else if (audioVersion?.youtubeVideoId && audioVersion.youtubePublic) {
-    jsonLd.associatedMedia = {
-      "@type": "VideoObject",
-      contentUrl: `https://www.youtube.com/watch?v=${audioVersion.youtubeVideoId}`,
-      embedUrl: `https://www.youtube.com/embed/${audioVersion.youtubeVideoId}`,
     };
   } else if (sinAudio) {
     jsonLd.associatedMedia = { "@type": "AudioObject", contentUrl: sinAudio, encodingFormat: "audio/mpeg", name: "Sinopsis" };

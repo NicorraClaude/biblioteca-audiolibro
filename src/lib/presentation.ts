@@ -123,13 +123,15 @@ export function paraTarjeta(book: Book): Book {
 // o null si todavía no tiene. Prioriza el mp3: es el único que sigue sonando con
 // el teléfono bloqueado (YouTube bloquea el segundo plano fuera de Premium).
 export function getPlayableTrack(book: Book): PlayableTrack | null {
-  const mp3 = book.audioVersions.find((v) => v.audioUrl && v.status === "ready");
-  if (mp3?.audioUrl) {
-    return { title: book.title, author: book.author, slug: book.slug, kind: "audio", src: mp3.audioUrl, cover: book.coverImageUrl };
-  }
+  // (Desde el 30/11/2026 el libro completo va primero por YouTube si el video ya
+  // está público: es lo que monetiza. El mp3 es el puente hasta que sube.)
   const yt = book.audioVersions.find((v) => v.youtubeVideoId && v.youtubePublic);
   if (yt?.youtubeVideoId) {
     return { title: book.title, author: book.author, slug: book.slug, kind: "youtube", src: yt.youtubeVideoId, cover: book.coverImageUrl };
+  }
+  const mp3 = book.audioVersions.find((v) => v.audioUrl && v.status === "ready");
+  if (mp3?.audioUrl) {
+    return { title: book.title, author: book.author, slug: book.slug, kind: "audio", src: mp3.audioUrl, cover: book.coverImageUrl };
   }
 
   // Si el libro completo todavía no está narrado, ofrecer el RESUMEN, que sí lo

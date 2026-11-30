@@ -11,8 +11,11 @@
 #   2. Sinopsis + resumen + AUDIO del catálogo de capa 1  → fill-summaries.ts
 #   3. Subida a YouTube de lo que tenga audio y no video  → upload-resumenes-youtube.ts
 #
-# El audio SIEMPRE queda en R2 y escuchable en la ficha, tenga o no video: la
-# cuota de YouTube no puede dejar el catálogo mudo.
+# El audio queda en R2 y escuchable en la ficha MIENTRAS no tenga video: la cuota
+# de YouTube no puede dejar el catálogo mudo. Una vez que el video está público, el
+# mp3 se borra de R2 (etapa "Limpieza de audios ya subidos") y la ficha reproduce
+# desde YouTube. Decisión de Nico, 30/11/2026: YouTube es lo que monetiza y R2 se
+# usa sólo el tiempo necesario.
 set -uo pipefail
 
 PEDIDOS="${PEDIDOS:-10}"
@@ -121,6 +124,21 @@ fi
 
 if [ "$MODERNOS" != "0" ]; then
   REQ_LIMIT="$MODERNOS" run_step "Fichas modernas" npx tsx scripts/build-modernos.ts
+fi
+
+# LIMPIEZA: borra de R2 los mp3 de audiolibros completos cuyo video YA está público
+# en YouTube. Va ANTES de las subidas a propósito: lo que se sube hoy se borra recién
+# en la corrida de mañana, con el video ya procesado. Cada borrado se confirma
+# contra YouTube en el momento; ante la duda, el mp3 se queda.
+#   LIMPIAR_AUDIOS=simular (por defecto) → sólo cuenta y lo anota en la bitácora
+#   LIMPIAR_AUDIOS=aplicar               → borra
+#   LIMPIAR_AUDIOS=0                     → no corre
+# Corre en todas las corridas (también en la de pedidos): no depende de YOUTUBE.
+LIMPIAR_AUDIOS="${LIMPIAR_AUDIOS:-simular}"
+if [ "$LIMPIAR_AUDIOS" = "aplicar" ]; then
+  APLICAR=1 run_step "Limpieza de audios ya subidos" npx tsx scripts/limpiar-audios-subidos.ts
+elif [ "$LIMPIAR_AUDIOS" != "0" ]; then
+  APLICAR=0 run_step "Limpieza de audios ya subidos (simulacro)" npx tsx scripts/limpiar-audios-subidos.ts
 fi
 
 # YouTube va ANTES del catálogo, pero con TOPE DE TIEMPO: con la cuota ampliada

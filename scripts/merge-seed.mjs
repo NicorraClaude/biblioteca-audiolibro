@@ -24,11 +24,26 @@ function pick(field, a, b) {
   return b; // resto: gana el working local (es la edición más reciente)
 }
 
+// Un mp3 borrado de R2 no puede "resucitar". La regla de arriba ("gana el más
+// largo") elegiría el lado viejo, que todavía trae el audioUrl, y la ficha quedaría
+// apuntando a un archivo que ya no existe. Si CUALQUIERA de los dos lados marcó una
+// versión con audioBorradoEn, en el resultado esa versión queda sin audioUrl.
+const lista = (v) => { try { const x = typeof v === 'string' ? JSON.parse(v) : v; return Array.isArray(x) ? x : []; } catch { return []; } };
+const claveVersion = (v) => `${v.voiceId}|${v.language ?? ''}`;
+function respetarBorrados(elegido, a, b) {
+  const borrados = new Map();
+  for (const v of [...lista(a), ...lista(b)]) if (v?.audioBorradoEn) borrados.set(claveVersion(v), v.audioBorradoEn);
+  if (!borrados.size) return elegido;
+  const out = lista(elegido).map((v) => (borrados.has(claveVersion(v)) ? { ...v, audioUrl: null, audioBorradoEn: borrados.get(claveVersion(v)) } : v));
+  return typeof elegido === 'string' ? JSON.stringify(out) : out;
+}
+
 function mergeBook(a, b) {
   if (!a) return b;
   if (!b) return a;
   const out = {};
   for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) out[k] = pick(k, a[k], b[k]);
+  if (!empty(out.audioVersions)) out.audioVersions = respetarBorrados(out.audioVersions, a.audioVersions, b.audioVersions);
   return out;
 }
 

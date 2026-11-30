@@ -8,11 +8,14 @@ import { PlayButton } from "@/components/player/Player";
 // Sección "Escuchar" de la ficha — usa el reproductor flotante (sigue sonando
 // al navegar). Solo audio PROPIO (YouTube de nuestro canal o mp3 IA).
 function trackFor(book: Book, v: AudioVersion): PlayableTrack | null {
-  // mp3 primero: sigue sonando en segundo plano; el embed de YouTube no.
-  if (v.audioUrl && v.status === "ready")
-    return { title: book.title, author: book.author, slug: book.slug, kind: "audio", src: v.audioUrl, cover: book.coverImageUrl };
+  // YouTube primero (decisión de Nico, 30/11/2026): el canal es la única vía de
+  // monetización, así que si el video ya está público se escucha desde ahí. El mp3
+  // propio es sólo el puente hasta que el video sube; después se borra de R2
+  // (scripts/limpiar-audios-subidos.ts).
   if (v.youtubeVideoId && v.youtubePublic)
     return { title: book.title, author: book.author, slug: book.slug, kind: "youtube", src: v.youtubeVideoId, cover: book.coverImageUrl };
+  if (v.audioUrl && v.status === "ready")
+    return { title: book.title, author: book.author, slug: book.slug, kind: "audio", src: v.audioUrl, cover: book.coverImageUrl };
   return null;
 }
 
