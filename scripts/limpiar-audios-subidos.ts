@@ -70,7 +70,9 @@ export function motivoParaConservar(video: any | undefined, canalPropio: string,
   if (video.status?.uploadStatus !== "processed") return `YouTube todavía no terminó de procesarlo (${video.status?.uploadStatus})`;
   if (video.status?.embeddable === false) return "el video no permite insertarse en el sitio";
   const dur = segundosISO(video.contentDetails?.duration);
-  if (dur < 300) return `el video dura ${dur} s: demasiado corto para un libro`;
+  // (Eran 300 s; hay obras legítimas de 4 minutos, como "Mi último adiós". Lo que
+  // garantiza que el video está entero es la comparación con el mp3 medido.)
+  if (dur < 60) return `el video dura ${dur} s: demasiado corto para un libro`;
   if (estimado && dur < estimado * 0.6) return `el video dura ${Math.round(dur / 60)} min y se esperaban ~${Math.round(estimado / 60)}`;
   return null;
 }

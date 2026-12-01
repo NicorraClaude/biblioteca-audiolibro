@@ -120,6 +120,8 @@ async function main() {
     youtubeVideoId: previa?.youtubeVideoId ?? null,
     youtubePublic: previa?.youtubeVideoId ? !!previa.youtubePublic : false,
     ...(previa?.youtubeSubidoEn ? { youtubeSubidoEn: previa.youtubeSubidoEn } : {}),
+    ...(previa?.youtubeReemplaza ? { youtubeReemplaza: previa.youtubeReemplaza } : {}),
+    ...(previa?.youtubeReemplazadoEn ? { youtubeReemplazadoEn: previa.youtubeReemplazadoEn } : {}),
     audioUrl: url,
     durationSeconds: Math.round(body.length / 900) * 60,
     status: "ready",

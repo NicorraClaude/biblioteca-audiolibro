@@ -48,6 +48,22 @@ function fusionarVersiones(elegido, a, b) {
         cambio = true;
       }
     }
+    // Video reemplazado (el anterior estaba cortado): gana el lado que hizo el
+    // reemplazo, aunque el "elegido" sea el otro. Si no, una corrida que arrancó
+    // antes devolvería el catálogo al video viejo, que se borra del canal.
+    const reemplazo = grupo.find((o) => (o.youtubeReemplaza || o.youtubeReemplazadoEn) && o.youtubeVideoId);
+    if (reemplazo && !r.youtubeReemplaza && !r.youtubeReemplazadoEn && r.youtubeVideoId !== reemplazo.youtubeVideoId) {
+      r = { ...r, youtubeVideoId: reemplazo.youtubeVideoId, youtubePublic: reemplazo.youtubePublic ?? true };
+      for (const k of ['youtubeSubidoEn', 'youtubeReemplaza', 'youtubeReemplazadoEn', 'durationSeconds']) if (reemplazo[k] != null) r[k] = reemplazo[k];
+      cambio = true;
+    }
+    // Reemplazo ya confirmado de un lado y todavía pendiente del otro: queda confirmado.
+    const confirmado = grupo.find((o) => o.youtubeReemplazadoEn && o.youtubeVideoId === r.youtubeVideoId);
+    if (confirmado && r.youtubeReemplaza) {
+      const { youtubeReemplaza: _viejo, ...resto } = r;
+      r = { ...resto, youtubeReemplazadoEn: confirmado.youtubeReemplazadoEn };
+      cambio = true;
+    }
     const borrado = grupo.find((o) => o.audioBorradoEn);
     if (borrado && r.youtubeVideoId && (r.audioUrl || !r.audioBorradoEn)) {
       r = { ...r, audioUrl: null, audioBorradoEn: borrado.audioBorradoEn };

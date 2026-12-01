@@ -16,7 +16,10 @@ export type AudioVersion = {
   youtubePublic?: boolean; // true solo cuando el video ya es público (post-auditoría); hasta entonces se sirve el mp3
   archiveId?: string | null; // identificador de archive.org (grabación LibriVox, reproducible ya)
   audioUrl?: string | null; // mp3 propio (narrado TTS) servido por la app
-  youtubeSubidoEn?: string | null; // cuándo se subió el video (la limpieza de R2 espera 48 h)
+  youtubeSubidoEn?: string | null; // cuándo se subió el video (la limpieza de R2 espera 20 h)
+  /** Video cortado al que éste reemplaza; se borra del canal cuando YouTube confirma el nuevo. */
+  youtubeReemplaza?: string | null;
+  youtubeReemplazadoEn?: string | null; // fecha en que se borró del canal el video cortado
   audioBorradoEn?: string | null; // fecha en que se borró el mp3 de R2 por estar ya en YouTube
   // Idioma de ESTA grabación. Sin este campo, el audio de una traducción y el del
   // original eran indistinguibles: alguien leía la traducción al español, apretaba
