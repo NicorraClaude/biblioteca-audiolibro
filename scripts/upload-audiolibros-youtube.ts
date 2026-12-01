@@ -37,6 +37,9 @@ const LIMIT = Number(process.env.REQ_LIMIT ?? 2);
 const MAX_MS = Number(process.env.YT_LIBROS_MIN ?? 0) * 60_000;
 const INICIO = Date.now();
 const SIMULAR = process.env.YT_SIMULAR === "1";
+// Cuota de la API o tope diario de videos del canal ("The user has exceeded the
+// number of videos they may upload"): en los dos casos no tiene sentido seguir hoy.
+const TOPE_YOUTUBE = /quota|uploadLimitExceeded|rateLimitExceeded|dailyLimitExceeded|exceeded the number of videos/i;
 const REEMPLAZOS_MAX = Number(process.env.YT_REEMPLAZOS ?? 60);
 const SOLO_SLUGS = (process.env.SOLO_SLUGS ?? "").split(",").map((s) => s.trim()).filter(Boolean);
 const SITE = "https://biblioteca-audiolibros.vercel.app";
@@ -307,7 +310,7 @@ async function reemplazarCortados(all: any[], registro: Record<string, string>):
   cortados.sort((x, y) => (y.real - y.dur) - (x.real - x.dur));
   console.log(`\n✂️  Videos a los que les falta el final: ${cortados.length} · en esta corrida: ${Math.min(cortados.length, REEMPLAZOS_MAX)}`);
 
-  let hechos = 0;
+  let hechos = 0, tope = false;
   for (const { b: book, i, dur } of cortados.slice(0, REEMPLAZOS_MAX)) {
     if (MAX_MS && Date.now() - INICIO > MAX_MS) { console.log(`\n⏱  Tope de ${MAX_MS / 60_000} min alcanzado.`); break; }
     const a = versiones(book); const v = a[i];
@@ -358,13 +361,14 @@ async function reemplazarCortados(all: any[], registro: Record<string, string>):
     } catch (e) {
       const msg = (e as Error).message;
       console.error(`  ✗ ${book.slug}: ${msg}`);
-      if (/quota|uploadLimitExceeded|rateLimitExceeded|dailyLimitExceeded/i.test(msg)) { console.log("  ⏸  YouTube: cuota diaria agotada. Sigo mañana."); break; }
+      if (TOPE_YOUTUBE.test(msg)) { console.log("  ⏸  YouTube no acepta más videos por hoy. Sigo en la próxima corrida."); tope = true; break; }
     } finally {
       await rm(dir, { recursive: true, force: true });
     }
   }
   console.log(`\n♻️  Subidos ${hechos} videos completos en reemplazo de cortados.`);
-  return hechos;
+  // Negativo = YouTube cortó por tope: main no intenta subidas nuevas hoy.
+  return tope ? -hechos - 1 : hechos;
 }
 
 async function main() {
@@ -402,9 +406,9 @@ async function main() {
 
   // REEMPLAZO de videos cortados: va antes que las subidas nuevas (un video al que
   // le falta el final es un defecto a la vista de quien lo escucha).
-  let reemplazados = 0;
+  let reemplazados = 0, topeEnReemplazos = false;
   if (!SIMULAR && REEMPLAZOS_MAX > 0 && !SOLO_SLUGS.length) {
-    try { reemplazados = await reemplazarCortados(all, registro); }
+    try { reemplazados = await reemplazarCortados(all, registro); if (reemplazados < 0) { topeEnReemplazos = true; reemplazados = -reemplazados - 1; } }
     catch (e) { console.error(`⚠️  Reemplazo de videos cortados: ${(e as Error).message}`); }
   }
 
@@ -417,7 +421,8 @@ async function main() {
   const esIngles = (b: (typeof all)[number]) => (idiomaDe(versionParaSubir(b), b) === "en" ? 1 : 0);
   listos.sort((a, b) => esIngles(a) - esIngles(b) || conResumen(b) - conResumen(a) || (b.downloadCount ?? 0) - (a.downloadCount ?? 0));
   const elegibles = SOLO_SLUGS.length ? listos.filter((b) => SOLO_SLUGS.includes(b.slug)) : listos;
-  const pend = elegibles.slice(0, Math.max(0, LIMIT - reemplazados));
+  const pend = topeEnReemplazos ? [] : elegibles.slice(0, Math.max(0, LIMIT - reemplazados));
+  if (topeEnReemplazos) console.log("⏸  YouTube ya cortó por tope en los reemplazos: hoy no intento subidas nuevas.");
   console.log(`\n📚 Audiolibros completos a subir: ${pend.length} (de ${listos.length} pendientes)\n`);
 
   const enCanal = SIMULAR ? new Map<string, string>() : await titulosPublicados();
@@ -485,7 +490,7 @@ async function main() {
       await sleep(300);
     } catch (e) {
       const msg = (e as Error).message;
-      if (/quota|uploadLimitExceeded|rateLimitExceeded|dailyLimitExceeded/i.test(msg)) {
+      if (TOPE_YOUTUBE.test(msg)) {
         cuotaAgotada = true;
         console.log("  ⏸  YouTube: cuota diaria agotada. Corto acá.");
       } else { errores.push(`${book.slug}: ${msg}`); console.error(`  ✗ ${msg}`); }
