@@ -1,5 +1,40 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-01 11:01 UTC` · pedidos=10 modernos=0 biblioteca=0 youtube=1
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (96): al video le falta el final: dura N min y el audio N
+     conservados (10): el video dura N min y se esperaban ~N
+     conservados (1): el video dura N s: demasiado corto para un libro
+  ✅ Borrados 59 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+  📺 A subir a YouTube: 0 (de 0 pendientes)
+  🔎 Canal: 1491 videos públicos leídos para evitar repetidos.
+  ✅ Subidos 0 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+     · rizal-s-own-story-of-his-life: The user has exceeded the number of videos they may upload.
+     · a-modest-proposal-for-preventing-the-children-of-poor-people-in-ireland-from-bei: The user has exceeded the number of videos they may upload.
+     · the-prince: The user has exceeded the number of videos they may upload.
+  ✅ Subidos 31 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✗ color-images-from-mars-rovers-spirit-and-opportunity: The user has uploaded too many thumbnails recently. Please try the request again later.
+    ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
+  ⚠️  1 fallaron.
+  ✅ 10 miniaturas puestas · quedan 33.
+  ```
+
 ## `2026-11-30 21:52 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1260,39 +1295,5 @@
     ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
   ⚠️  1 fallaron.
   ✅ 101 miniaturas puestas · quedan 496.
-  ```
-
-## `2026-10-24 13:04 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: 5RSIW2jNOi0 → https://youtu.be/5RSIW2jNOi0
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (8/8)
-  ✅ Subidos 8 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (231 MB)...
-    ✓ videoId: 3b_9Y2hZVL4 → https://youtu.be/3b_9Y2hZVL4
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 28 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✗ through-the-looking-glass: The user has uploaded too many thumbnails recently. Please try the request again later.
-    ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
-  ⚠️  1 fallaron.
-  ✅ 0 miniaturas puestas · quedan 558.
   ```
 
