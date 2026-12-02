@@ -1,5 +1,45 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-02 06:25 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (96): al video le falta el final: dura N min y el audio N
+     conservados (10): el video dura N min y se esperaban ~N
+     conservados (1): el video dura N s: demasiado corto para un libro
+  ✅ Borrados 43 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+  📺 A subir a YouTube: 0 (de 0 pendientes)
+  🔎 Canal: 1500 videos públicos leídos para evitar repetidos.
+  ✅ Subidos 0 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    ✓ nuevo: https://youtu.be/_BIA0-HaQTA (reemplaza a LCq6MsFBwhg, que se borra cuando YouTube confirme el nuevo)
+  ♻️  Subidos 60 videos completos en reemplazo de cortados.
+  📚 Audiolibros completos a subir: 0 (de 142 pendientes)
+  ✅ Subidos 0 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✗ illustrated-catalogue-of-the-historical-and-world-renowned-collection-of-torture: The request cannot be completed because you have exceeded your <a href="/youtube/data/getting-started#quota">quota</a>.
+    ⏸  Cuota agotada, corto acá.
+  ⚠️  2 fallaron.
+  ✅ 91 miniaturas puestas · quedan 2.
+  ```
+
 ## `2026-12-01 11:01 UTC` · pedidos=10 modernos=0 biblioteca=0 youtube=1
 
 - ✅ **Pedidos de títulos**
@@ -1261,39 +1301,5 @@
     ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
   ⚠️  1 fallaron.
   ✅ 97 miniaturas puestas · quedan 415.
-  ```
-
-## `2026-10-25 13:38 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: tRmoQSiMezQ → https://youtu.be/tRmoQSiMezQ
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (8/8)
-  ✅ Subidos 8 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (32 MB)...
-    ✓ videoId: BWpGyG3CUq0 → https://youtu.be/BWpGyG3CUq0
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 29 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✗ murphy-a-message-to-dog-lovers: The user has uploaded too many thumbnails recently. Please try the request again later.
-    ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
-  ⚠️  1 fallaron.
-  ✅ 101 miniaturas puestas · quedan 496.
   ```
 
