@@ -1,5 +1,45 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-03 10:52 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (46): al video le falta el final: dura N min y el audio N
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (3): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 88 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+  📺 A subir a YouTube: 0 (de 0 pendientes)
+  🔎 Canal: 1509 videos públicos leídos para evitar repetidos.
+  ✅ Subidos 0 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (103 MB)...
+    ✓ videoId: gqgSuROcv_4 → https://youtu.be/gqgSuROcv_4
+    ✓ agregado a la lista "Full audiobooks in English"
+  ✅ Subidos 14 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ winnie-the-pooh → zUEqNVQrQF0
+    ✓ el-clavo → PI5ma8mWjNc
+    ✓ illustrated-catalogue-of-the-historical-and-world-renowned-collection-of-torture → juBoa3vaixc
+  ✅ 62 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-02 06:25 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1267,39 +1307,5 @@
     ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
   ⚠️  2 fallaron.
   ✅ 99 miniaturas puestas · quedan 331.
-  ```
-
-## `2026-10-26 15:39 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: RH9oqu3xUWk → https://youtu.be/RH9oqu3xUWk
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (7/7)
-  ✅ Subidos 7 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (10 MB)...
-    ✓ videoId: hCowJblD59Y → https://youtu.be/hCowJblD59Y
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 9 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✗ manures-and-the-principles-of-manuring: The user has uploaded too many thumbnails recently. Please try the request again later.
-    ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
-  ⚠️  1 fallaron.
-  ✅ 97 miniaturas puestas · quedan 415.
   ```
 
