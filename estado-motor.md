@@ -1,5 +1,45 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-04 17:54 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (10): su video figura en más de un libro del catálogo
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (3): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 60 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+  📺 A subir a YouTube: 0 (de 0 pendientes)
+  🔎 Canal: 1532 videos públicos leídos para evitar repetidos.
+  ✅ Subidos 0 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (136 MB)...
+    ✓ videoId: PztJEjM1Nr8 → https://youtu.be/PztJEjM1Nr8
+    ✓ agregado a la lista "Full audiobooks in English"
+  ✅ Subidos 60 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ the-case-book-of-sherlock-holmes → QEj5bK8iIx0
+    ✓ the-secret-of-father-brown → gwPs7jnqc7I
+    ✓ the-red-terror-in-russia → NTQNGgNF2T4
+  ✅ 60 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-03 10:52 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1273,39 +1313,5 @@
     ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
   ⚠️  1 fallaron.
   ✅ 101 miniaturas puestas · quedan 242.
-  ```
-
-## `2026-10-27 15:05 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: RozxuAL4bPg → https://youtu.be/RozxuAL4bPg
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (7/7)
-  ✅ Subidos 7 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (157 MB)...
-    ✓ videoId: CU1AUq0jTog → https://youtu.be/CU1AUq0jTog
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 6 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✗ the-love-letters-of-mary-wollstonecraft-to-gilbert-imlay: The user has uploaded too many thumbnails recently. Please try the request again later.
-    ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
-  ⚠️  2 fallaron.
-  ✅ 99 miniaturas puestas · quedan 331.
   ```
 
