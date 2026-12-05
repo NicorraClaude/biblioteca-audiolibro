@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-05 17:44 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (3): al video le falta el final: dura N min y el audio N
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (3): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 57 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: sMj3e5OTFUU → https://youtu.be/sMj3e5OTFUU
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (6/6)
+  ✅ Subidos 6 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (148 MB)...
+    ✓ videoId: 4R_VUV6HaJU → https://youtu.be/4R_VUV6HaJU
+    ✓ agregado a la lista "Full audiobooks in English"
+  ✅ Subidos 57 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✗ the-last-evolution: The user has uploaded too many thumbnails recently. Please try the request again later.
+    ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
+  ⚠️  1 fallaron.
+  ✅ 41 miniaturas puestas · quedan 25.
+  ```
+
 ## `2026-12-04 17:54 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1279,39 +1320,5 @@
     ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
   ⚠️  1 fallaron.
   ✅ 101 miniaturas puestas · quedan 150.
-  ```
-
-## `2026-10-28 15:36 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: 9KVTLylFqA0 → https://youtu.be/9KVTLylFqA0
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (7/7)
-  ✅ Subidos 7 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (84 MB)...
-    ✓ videoId: l01rjJaT1KE → https://youtu.be/l01rjJaT1KE
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 4 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✗ amor-y-pedagogia: The user has uploaded too many thumbnails recently. Please try the request again later.
-    ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
-  ⚠️  1 fallaron.
-  ✅ 101 miniaturas puestas · quedan 242.
   ```
 
