@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-06 17:36 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (10): su video figura en más de un libro del catálogo
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (4): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 59 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: f99NQERA-4M → https://youtu.be/f99NQERA-4M
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (5/5)
+  ✅ Subidos 5 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (148 MB)...
+    ✓ videoId: IQSff8auU2E → https://youtu.be/IQSff8auU2E
+    ✓ agregado a la lista "Full audiobooks in English"
+  ✅ Subidos 24 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ as-a-woman-thinks → 7rRDKfAPHP4
+    ✓ illustrated-catalogue-of-the-historical-and-world-renowned-collection-of-torture → et2fTihdL6I
+    ✓ samphire → 7NA2oyVYpko
+  ✅ 54 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-05 17:44 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1286,39 +1327,5 @@
     ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
   ⚠️  4 fallaron.
   ✅ 100 miniaturas puestas · quedan 61.
-  ```
-
-## `2026-10-29 15:43 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: -g41Gv3oT-U → https://youtu.be/-g41Gv3oT-U
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (7/7)
-  ✅ Subidos 7 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (203 MB)...
-    ✓ videoId: q0VuqW8Aq0k → https://youtu.be/q0VuqW8Aq0k
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 2 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✗ poirot-investigates: The user has uploaded too many thumbnails recently. Please try the request again later.
-    ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
-  ⚠️  1 fallaron.
-  ✅ 101 miniaturas puestas · quedan 150.
   ```
 
