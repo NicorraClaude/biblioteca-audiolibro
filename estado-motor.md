@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-07 22:09 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (10): su video figura en más de un libro del catálogo
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (4): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 24 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: QiZa8FC28Hg → https://youtu.be/QiZa8FC28Hg
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (6/6)
+  ✅ Subidos 6 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (170 MB)...
+    ✓ videoId: PlztIlXe5rM → https://youtu.be/PlztIlXe5rM
+    ✓ agregado a la lista "Audiolibros completos en español"
+  ✅ Subidos 2 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ halma → PlztIlXe5rM
+    ✓ salambo → I3B9SbmQlhY
+    ✓ origenes-de-la-novela-tomo-ii → QiZa8FC28Hg
+  ✅ 8 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-06 17:36 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1293,39 +1334,5 @@
     ✓ tierra-virgen → uHG0Twy5ZcI
     ✓ tierra-virgen → ogdT7vmqIOQ
   ✅ 74 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-10-30 15:27 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: Exa4O4yED60 → https://youtu.be/Exa4O4yED60
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (6/6)
-  ✅ Subidos 6 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (128 MB)...
-    ✓ videoId: -drxS2WdcjY → https://youtu.be/-drxS2WdcjY
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 5 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✗ social-organization-b-a-study-of-the-larger-mind: The user has uploaded too many thumbnails recently. Please try the request again later.
-    ⏸  YouTube no acepta más miniaturas por ahora. Sigo mañana.
-  ⚠️  4 fallaron.
-  ✅ 100 miniaturas puestas · quedan 61.
   ```
 
