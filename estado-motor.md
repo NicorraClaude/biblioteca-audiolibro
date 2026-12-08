@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-08 20:54 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (2): al video le falta el final: dura N min y el audio N
+     conservados (1): YouTube no devuelve el video (borrado o privado)
+     conservados (1): el video dura N min y se esperaban ~N
+  ✅ Borrados 2 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: 9ah3KdEvEGQ → https://youtu.be/9ah3KdEvEGQ
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (6/6)
+  ✅ Subidos 6 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    ✓ agregado a la lista "Audiolibros completos en español"
+  → guerra-de-granada-hecha-por-el-rey-d-felipe-ii-contra-los-moriscos-de-aquel-rein [nova/es] 9 h 55 min
+    ⏭️  ya está en el canal (9ah3KdEvEGQ): lo anoto y sigo.
+  ✅ Subidos 4 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ tirano-banderas-novela-de-tierra-caliente → ND_-lpZ7mAE
+    ✓ colon-en-puerto-rico → b86FXP-Uo7A
+    ✓ colon-en-puerto-rico → zZi9OcWzN-A
+  ✅ 13 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-07 22:09 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1300,39 +1341,5 @@
     ✓ novelas-ejemplares-y-amorosas → mHnld6nBwaw
     ✓ vidas-ejemplares-beethoven-miguel-angel-tolstoi → sbe0xGTOwaQ
   ✅ 9 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-10-31 14:52 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: KU6-1uiYp6A → https://youtu.be/KU6-1uiYp6A
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (7/7)
-  ✅ Subidos 7 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (235 MB)...
-    ✓ videoId: Q0ZjzyFsYcg → https://youtu.be/Q0ZjzyFsYcg
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 5 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ diario-de-su-residencia-en-chile-1822-y-de-su-viaje-al-brasil-1823 → MA6kLuxxAbA
-    ✓ tierra-virgen → uHG0Twy5ZcI
-    ✓ tierra-virgen → ogdT7vmqIOQ
-  ✅ 74 miniaturas puestas · quedan 0.
   ```
 
