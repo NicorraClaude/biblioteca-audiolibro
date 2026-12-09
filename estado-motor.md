@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-09 23:45 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (10): su video figura en más de un libro del catálogo
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (4): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 4 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: G4q1jsRobbA → https://youtu.be/G4q1jsRobbA
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (6/6)
+  ✅ Subidos 6 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (236 MB)...
+    ✓ videoId: z_igm47I8cM → https://youtu.be/z_igm47I8cM
+    ✓ agregado a la lista "Audiolibros completos en español"
+  ✅ Subidos 5 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ guerra-de-granada-hecha-por-el-rey-d-felipe-ii-contra-los-moriscos-de-aquel-rein → VumJwIfFOLs
+    ✓ dramas-2-de-2-lucrecia-borgia → G4q1jsRobbA
+    ✓ dramas-2-de-2-lucrecia-borgia → z_igm47I8cM
+  ✅ 12 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-08 20:54 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1307,39 +1348,5 @@
     ✓ en-las-orillas-del-sar → 9Y19oiOg8dU
     ✓ en-las-orillas-del-sar → IJ9Y8qrb4HI
   ✅ 12 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-01 15:30 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: sbe0xGTOwaQ → https://youtu.be/sbe0xGTOwaQ
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (7/7)
-  ✅ Subidos 7 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (6 MB)...
-    ✓ videoId: HwOeTZlMSHc → https://youtu.be/HwOeTZlMSHc
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 2 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ 20-poemas-para-ser-leidos-en-el-tranvia → ZhUNPtz_-TU
-    ✓ novelas-ejemplares-y-amorosas → mHnld6nBwaw
-    ✓ vidas-ejemplares-beethoven-miguel-angel-tolstoi → sbe0xGTOwaQ
-  ✅ 9 miniaturas puestas · quedan 0.
   ```
 
