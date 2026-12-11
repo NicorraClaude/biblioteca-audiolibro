@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-11 02:00 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (2): al video le falta el final: dura N min y el audio N
+     conservados (1): YouTube no devuelve el video (borrado o privado)
+     conservados (1): el video dura N min y se esperaban ~N
+  ✅ Borrados 6 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: u_ISsZIi1k8 → https://youtu.be/u_ISsZIi1k8
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (5/5)
+  ✅ Subidos 5 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (175 MB)...
+    ✓ videoId: ZHo63yfYsxQ → https://youtu.be/ZHo63yfYsxQ
+    ✓ agregado a la lista "Audiolibros completos en español"
+  ✅ Subidos 5 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ la-reina-calafia-novela → SizFLRnUMrM
+    ✓ la-reina-calafia-novela → tCHoWAwyCYo
+    ✓ cuentos-valencianos → u_ISsZIi1k8
+  ✅ 14 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-09 23:45 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1314,39 +1355,5 @@
     ✓ obras → DwBuYkz7mZc
     ✓ cuentos-escogidos → MuzWt2cggYs
   ✅ 8 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-02 18:51 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: Bb2EKvQmXkI → https://youtu.be/Bb2EKvQmXkI
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (6/6)
-  ✅ Subidos 6 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (96 MB)...
-    ✓ videoId: Pg9Md4VOthw → https://youtu.be/Pg9Md4VOthw
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 6 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ la-madre-naturaleza-2-parte-de-los-pazos-de-ulloa → mgaNW1SbU8k
-    ✓ en-las-orillas-del-sar → 9Y19oiOg8dU
-    ✓ en-las-orillas-del-sar → IJ9Y8qrb4HI
-  ✅ 12 miniaturas puestas · quedan 0.
   ```
 
