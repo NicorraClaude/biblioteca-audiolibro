@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-12 01:55 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (10): su video figura en más de un libro del catálogo
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (4): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 6 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: -G6o6N_Ifxw → https://youtu.be/-G6o6N_Ifxw
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (6/6)
+  ✅ Subidos 6 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (235 MB)...
+    ✓ videoId: ybNJ1QoOa0c → https://youtu.be/ybNJ1QoOa0c
+    ✓ agregado a la lista "Audiolibros completos en español"
+  ✅ Subidos 6 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ teatro-selecto-tomo-2-de-4-tomo-2 → ybNJ1QoOa0c
+    ✓ estudios-militares-y-politicos → HkhX4FEvi_0
+    ✓ estudios-militares-y-politicos → qJC28jG1LXo
+  ✅ 12 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-11 02:00 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1321,39 +1362,5 @@
     ✓ el-quijote-apocrifo → 9Kdk8FrGPXo
     ✓ obras-dramaticas-de-euripides-1-de-3 → 5EZmIiKytQ8
   ✅ 10 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-03 16:33 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: xjxy92002CY → https://youtu.be/xjxy92002CY
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (6/6)
-  ✅ Subidos 6 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (221 MB)...
-    ✓ videoId: 50PbRrOTRu4 → https://youtu.be/50PbRrOTRu4
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 2 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ sotileza → xjxy92002CY
-    ✓ obras → DwBuYkz7mZc
-    ✓ cuentos-escogidos → MuzWt2cggYs
-  ✅ 8 miniaturas puestas · quedan 0.
   ```
 
