@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-13 00:35 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (2): al video le falta el final: dura N min y el audio N
+     conservados (1): YouTube no devuelve el video (borrado o privado)
+     conservados (1): el video dura N min y se esperaban ~N
+  ✅ Borrados 6 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: 9e-9YXgLU-k → https://youtu.be/9e-9YXgLU-k
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (7/7)
+  ✅ Subidos 7 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (118 MB)...
+    ✓ videoId: yboM-WS2QKU → https://youtu.be/yboM-WS2QKU
+    ✓ agregado a la lista "Audiolibros completos en español"
+  ✅ Subidos 7 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ dulce-dueno → -v94cTMnXfU
+    ✓ la-dama-errante-la-raza-tomo-i → 9e-9YXgLU-k
+    ✓ la-dama-errante-la-raza-tomo-i → yboM-WS2QKU
+  ✅ 17 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-12 01:55 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1328,39 +1369,5 @@
     ✓ los-apostoles → Z60mjonrLJc
     ✓ los-apostoles → 2zNKipuSlsY
   ✅ 12 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-04 16:36 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: 9Kdk8FrGPXo → https://youtu.be/9Kdk8FrGPXo
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (6/6)
-  ✅ Subidos 6 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (96 MB)...
-    ✓ videoId: Jgj86dLBsQ0 → https://youtu.be/Jgj86dLBsQ0
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 4 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ spanish-composition → S9a16wEQEO0
-    ✓ el-quijote-apocrifo → 9Kdk8FrGPXo
-    ✓ obras-dramaticas-de-euripides-1-de-3 → 5EZmIiKytQ8
-  ✅ 10 miniaturas puestas · quedan 0.
   ```
 
