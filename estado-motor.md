@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-14 00:09 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (10): su video figura en más de un libro del catálogo
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (4): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 7 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: oqItQMF8SPc → https://youtu.be/oqItQMF8SPc
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (8/8)
+  ✅ Subidos 8 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (5 MB)...
+    ✓ videoId: oUL4Yaj9EEE → https://youtu.be/oUL4Yaj9EEE
+    ✓ agregado a la lista "Full audiobooks in English"
+  ✅ Subidos 8 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ la-piedra-angular-novela → MknRiPx-K34
+    ✓ el-cisne-de-vilamorta → JhHXAvWElf0
+    ✓ el-cisne-de-vilamorta → ZSMng-HMG6c
+  ✅ 16 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-13 00:35 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1335,39 +1376,5 @@
     ✓ historia-de-la-instruccion-publica-en-puerto-rico-hasta-el-ano-de-1898 → gCwjC9WdCJM
     ✓ historia-de-la-instruccion-publica-en-puerto-rico-hasta-el-ano-de-1898 → Q4zoAk3YCQ4
   ✅ 10 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-05 16:48 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: CIfDEhHi8bc → https://youtu.be/CIfDEhHi8bc
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (7/7)
-  ✅ Subidos 7 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (184 MB)...
-    ✓ videoId: QX8mdhkpd7I → https://youtu.be/QX8mdhkpd7I
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 5 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ lo-prohibido-novela-completa → CIfDEhHi8bc
-    ✓ los-apostoles → Z60mjonrLJc
-    ✓ los-apostoles → 2zNKipuSlsY
-  ✅ 12 miniaturas puestas · quedan 0.
   ```
 
