@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-15 05:41 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (2): al video le falta el final: dura N min y el audio N
+     conservados (1): YouTube no devuelve el video (borrado o privado)
+     conservados (1): el video dura N min y se esperaban ~N
+  ✅ Borrados 8 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: 0qWxu0AMWjQ → https://youtu.be/0qWxu0AMWjQ
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (7/7)
+  ✅ Subidos 7 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (111 MB)...
+    ✓ videoId: G_3QnK-sHlA → https://youtu.be/G_3QnK-sHlA
+    ✓ agregado a la lista "Full audiobooks in English"
+  ✅ Subidos 4 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ cuentos-ingenuos → _urhFtgyI_c
+    ✓ sonata-de-otono → OiXrBXCOwls
+    ✓ the-ancient-bronze-implements-weapons-and-ornaments-of-great-britain-and-ireland → 0qWxu0AMWjQ
+  ✅ 14 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-14 00:09 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1342,39 +1383,5 @@
     ✓ la-politica-de-los-estados-unidos-en-el-continente-americano → o-heN8iIp8o
     ✓ gloria-novela-completa → j8Vijzew_vc
   ✅ 9 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-06 16:15 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: M7P4X9xr8Gs → https://youtu.be/M7P4X9xr8Gs
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (7/7)
-  ✅ Subidos 7 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (183 MB)...
-    ✓ videoId: v6R6mgTlQYs → https://youtu.be/v6R6mgTlQYs
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 3 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ nacha-regules-novela → v6R6mgTlQYs
-    ✓ historia-de-la-instruccion-publica-en-puerto-rico-hasta-el-ano-de-1898 → gCwjC9WdCJM
-    ✓ historia-de-la-instruccion-publica-en-puerto-rico-hasta-el-ano-de-1898 → Q4zoAk3YCQ4
-  ✅ 10 miniaturas puestas · quedan 0.
   ```
 
