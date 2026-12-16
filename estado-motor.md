@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-16 04:01 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (10): su video figura en más de un libro del catálogo
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (4): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 4 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: w_RP8O4CAL4 → https://youtu.be/w_RP8O4CAL4
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (8/8)
+  ✅ Subidos 8 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (112 MB)...
+    ✓ videoId: UnRoG538yms → https://youtu.be/UnRoG538yms
+    ✓ agregado a la lista "Audiolibros completos en español"
+  ✅ Subidos 6 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ la-incognita → tX3u8ddZzR0
+    ✓ la-incognita → chOCKfTa6HA
+    ✓ las-siete-partidas-del-rey-don-alfonso-el-sabio-2-de-3 → w_RP8O4CAL4
+  ✅ 14 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-15 05:41 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1349,39 +1390,5 @@
     ✓ la-lucha-por-la-vida-la-busca → dznvwYnLPec
     ✓ claros-varones-de-castilla-y-letras → aBkTUWsRqQA
   ✅ 5 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-07 15:08 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: o-heN8iIp8o → https://youtu.be/o-heN8iIp8o
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (6/6)
-  ✅ Subidos 6 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (106 MB)...
-    ✓ videoId: lCPqTSCs3wY → https://youtu.be/lCPqTSCs3wY
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 3 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ a-vuela-pluma-coleccion-de-articulos-literarios-y-politicos → luuD8g0d2WA
-    ✓ la-politica-de-los-estados-unidos-en-el-continente-americano → o-heN8iIp8o
-    ✓ gloria-novela-completa → j8Vijzew_vc
-  ✅ 9 miniaturas puestas · quedan 0.
   ```
 
