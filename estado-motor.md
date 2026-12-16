@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-16 19:13 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (6): el video se subió hace menos de N h
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (4): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 0 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: 6AOOxcOHxt0 → https://youtu.be/6AOOxcOHxt0
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (8/8)
+  ✅ Subidos 8 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (243 MB)...
+    ✓ videoId: I-zjI6fAF6U → https://youtu.be/I-zjI6fAF6U
+    ✓ agregado a la lista "Audiolibros completos en español"
+  ✅ Subidos 6 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ realidad-novela-en-cinco-jornadas → erTzXx9oYgQ
+    ✓ moral-social-b-apreciacion-de-hostos → Gg0jkQ2IrI0
+    ✓ moral-social-b-apreciacion-de-hostos → NjFzz4HBQJY
+  ✅ 14 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-16 04:01 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1357,38 +1398,5 @@
     ✓ la-lucha-por-la-vida-la-busca → -H46Nhcscmc
     ✓ claros-varones-de-castilla-y-letras → HrUvST2uQ4c
   ✅ 6 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-08 17:28 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-  📺 A subir a YouTube: 0 (de 0 pendientes)
-  🔎 Canal: 1315 videos públicos leídos para evitar repetidos.
-  ✅ Subidos 0 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (132 MB)...
-    ✓ videoId: aBkTUWsRqQA → https://youtu.be/aBkTUWsRqQA
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 5 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ la-gran-aldea → VQLLyN6DEPQ
-    ✓ la-lucha-por-la-vida-la-busca → dznvwYnLPec
-    ✓ claros-varones-de-castilla-y-letras → aBkTUWsRqQA
-  ✅ 5 miniaturas puestas · quedan 0.
   ```
 
