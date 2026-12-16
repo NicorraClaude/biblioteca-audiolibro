@@ -12231,7 +12231,7 @@
     "ebookPdfUrl": null,
     "ebookEpubUrl": "https://www.gutenberg.org/ebooks/19942.epub3.images",
     "affiliateLinks": null,
-    "audioVersions": "[{\"voiceId\":\"librivox\",\"voiceName\":\"Grabación LibriVox (voces reales)\",\"youtubeVideoId\":null,\"archiveId\":\"candide01_librivox\",\"durationSeconds\":14317,\"status\":\"ready\"},{\"voiceId\":\"onyx\",\"voiceName\":\"Onyx · voz masculina\",\"youtubeVideoId\":null,\"durationSeconds\":null,\"status\":\"pending\"},{\"voiceId\":\"nova\",\"voiceName\":\"Nova · voz femenina\",\"youtubeVideoId\":null,\"durationSeconds\":null,\"status\":\"pending\"}]",
+    "audioVersions": "[{\"voiceId\":\"librivox\",\"voiceName\":\"Grabación LibriVox (voces reales)\",\"youtubeVideoId\":null,\"archiveId\":\"candide01_librivox\",\"durationSeconds\":14317,\"status\":\"ready\"},{\"voiceId\":\"onyx\",\"voiceName\":\"Onyx · voz masculina\",\"youtubeVideoId\":null,\"durationSeconds\":null,\"status\":\"pending\"},{\"voiceId\":\"nova\",\"voiceName\":\"Nova · voz femenina\",\"youtubeVideoId\":null,\"durationSeconds\":null,\"status\":\"pending\"},{\"voiceId\":\"nova\",\"voiceName\":\"Nova · voz femenina (Español)\",\"language\":\"es\",\"youtubeVideoId\":null,\"youtubePublic\":false,\"audioUrl\":\"https://pub-6267ab43034a4d579ba54c2fb99d72d9.r2.dev/audiolibro/candide-es-nova.mp3\",\"durationSeconds\":12780,\"status\":\"ready\"}]",
     "summary": null,
     "publishedAt": "2026-12-15T05:56:08.940Z",
     "viewsCached": 0,
