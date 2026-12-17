@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-17 15:26 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (10): su video figura en más de un libro del catálogo
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (4): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 12 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: 7Roy9O77rDI → https://youtu.be/7Roy9O77rDI
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (9/9)
+  ✅ Subidos 9 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (163 MB)...
+    ✓ videoId: z9gl5_EXeug → https://youtu.be/z9gl5_EXeug
+    ✓ agregado a la lista "Audiolibros completos en español"
+  ✅ Subidos 7 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ la-estafeta-romantica → K4aqJ3acoso
+    ✓ la-estafeta-romantica → z9gl5_EXeug
+    ✓ vergara → Ai6FcXLcxbg
+  ✅ 16 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-16 19:13 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1366,37 +1407,5 @@
     ✓ el-abuelo-novela-en-cinco-jornadas → h4uXiVUHMyg
     ✓ luces-de-bohemia-esperpento → ZHQwIuLAFEc
   ✅ 8 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-09 19:07 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: HrUvST2uQ4c → https://youtu.be/HrUvST2uQ4c
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (6/6)
-  ✅ Subidos 6 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-  📚 Audiolibros completos a subir: 0 (de 0 pendientes)
-  ✅ Subidos 0 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ la-gran-aldea → Mr3BDID8bNc
-    ✓ la-lucha-por-la-vida-la-busca → -H46Nhcscmc
-    ✓ claros-varones-de-castilla-y-letras → HrUvST2uQ4c
-  ✅ 6 miniaturas puestas · quedan 0.
   ```
 
