@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-18 15:23 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (2): al video le falta el final: dura N min y el audio N
+     conservados (1): YouTube no devuelve el video (borrado o privado)
+     conservados (1): el video dura N min y se esperaban ~N
+  ✅ Borrados 7 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: cuhfoESvnlg → https://youtu.be/cuhfoESvnlg
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (8/8)
+  ✅ Subidos 8 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (184 MB)...
+    ✓ videoId: LKgxAx432-k → https://youtu.be/LKgxAx432-k
+    ✓ agregado a la lista "Full audiobooks in English"
+  ✅ Subidos 8 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ las-figuras-de-cera-novela → _uICVVFI2cM
+    ✓ la-nave-de-los-locos-b-novela → wmrvTh3ewEs
+    ✓ la-nave-de-los-locos-b-novela → aioW51hwr_A
+  ✅ 19 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-17 15:26 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1373,39 +1414,5 @@
     ✓ el-19-de-marzo-y-el-2-de-mayo → 6OQeVnjbtnI
     ✓ el-19-de-marzo-y-el-2-de-mayo → eMh91jdANc0
   ✅ 10 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-10 16:38 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: EYHWknejr30 → https://youtu.be/EYHWknejr30
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (5/5)
-  ✅ Subidos 5 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (173 MB)...
-    ✓ videoId: h4uXiVUHMyg → https://youtu.be/h4uXiVUHMyg
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 3 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ el-abuelo-novela-en-cinco-jornadas → EYHWknejr30
-    ✓ el-abuelo-novela-en-cinco-jornadas → h4uXiVUHMyg
-    ✓ luces-de-bohemia-esperpento → ZHQwIuLAFEc
-  ✅ 8 miniaturas puestas · quedan 0.
   ```
 
