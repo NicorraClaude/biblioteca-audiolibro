@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-19 14:37 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (10): su video figura en más de un libro del catálogo
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (4): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 8 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: RUhT1o49kaE → https://youtu.be/RUhT1o49kaE
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (8/8)
+  ✅ Subidos 8 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (71 MB)...
+    ✓ videoId: Xkl1PIxqGNY → https://youtu.be/Xkl1PIxqGNY
+    ✓ agregado a la lista "Full audiobooks in English"
+  ✅ Subidos 5 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ libros-de-caballerias-seleccion → NoJNqs8435U
+    ✓ libros-de-caballerias-seleccion → zgubULSwWzM
+    ✓ cabos-sueltos-literatura-y-linguistica → HPo-Pthx2rg
+  ✅ 13 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-18 15:23 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1380,39 +1421,5 @@
     ✓ el-caballero-encantado-cuento-real-inverosi-mil → X5msuaoViSA
     ✓ el-caballero-encantado-cuento-real-inverosi-mil → Uh5926K6huI
   ✅ 9 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-11 16:36 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: B1q3KhctRzQ → https://youtu.be/B1q3KhctRzQ
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (5/5)
-  ✅ Subidos 5 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (53 MB)...
-    ✓ videoId: EUajDmWOp7o → https://youtu.be/EUajDmWOp7o
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 5 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ espana-invertebrada-bosquejo-de-algunos-pensamientos-historicos → EUajDmWOp7o
-    ✓ el-19-de-marzo-y-el-2-de-mayo → 6OQeVnjbtnI
-    ✓ el-19-de-marzo-y-el-2-de-mayo → eMh91jdANc0
-  ✅ 10 miniaturas puestas · quedan 0.
   ```
 
