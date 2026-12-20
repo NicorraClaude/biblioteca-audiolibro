@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-20 14:52 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (2): al video le falta el final: dura N min y el audio N
+     conservados (1): YouTube no devuelve el video (borrado o privado)
+     conservados (1): el video dura N min y se esperaban ~N
+  ✅ Borrados 5 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: vYYkwx_CCfU → https://youtu.be/vYYkwx_CCfU
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (7/7)
+  ✅ Subidos 7 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (237 MB)...
+    ✓ videoId: PPRAVhThgok → https://youtu.be/PPRAVhThgok
+    ✓ agregado a la lista "Audiolibros completos en español"
+  ✅ Subidos 3 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ viaje-a-los-estados-unidos-tomo-iii → DqKa1kXic4s
+    ✓ la-vuelta-al-mundo-de-un-novelista-tomo-1 → PPRAVhThgok
+    ✓ historia-del-levantamiento-guerra-y-revolucion-de-espana-1-de-5 → BktY1kGDHfs
+  ✅ 13 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-19 14:37 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1386,40 +1427,6 @@
     ✓ la-venganza-de-don-mendo → BBG58LyLw_k
     ✓ cuentos-y-cronicas-obras-completas-vol-xiv → Qu68e7cSlHg
     ✓ cuentos-y-cronicas-obras-completas-vol-xiv → Gg-L64q4giY
-  ✅ 9 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-12 17:07 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: kpc-djatwhI → https://youtu.be/kpc-djatwhI
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (6/6)
-  ✅ Subidos 6 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (224 MB)...
-    ✓ videoId: Uh5926K6huI → https://youtu.be/Uh5926K6huI
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 3 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ historia-de-la-guerra-del-peloponeso-2-de-2 → kpc-djatwhI
-    ✓ el-caballero-encantado-cuento-real-inverosi-mil → X5msuaoViSA
-    ✓ el-caballero-encantado-cuento-real-inverosi-mil → Uh5926K6huI
   ✅ 9 miniaturas puestas · quedan 0.
   ```
 
