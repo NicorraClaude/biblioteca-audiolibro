@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-21 18:14 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (10): su video figura en más de un libro del catálogo
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (4): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 3 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: XzG89xQNkrc → https://youtu.be/XzG89xQNkrc
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (9/9)
+  ✅ Subidos 9 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (120 MB)...
+    ✓ videoId: MfSL7GcMtiE → https://youtu.be/MfSL7GcMtiE
+    ✓ agregado a la lista "Audiolibros completos en español"
+  ✅ Subidos 5 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ metamorfoseos-o-transformaciones-3-de-4 → EVfaPPGcJ9s
+    ✓ cuentos-ilustrados → apT-sf9F9dE
+    ✓ cuentos-ilustrados → w8kJ_xtymvM
+  ✅ 14 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-20 14:52 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1393,40 +1434,6 @@
     ✓ mala-hierba → 2CHLnNqjGKc
     ✓ dramas-1-de-2-hernani → iuEdpgXpJBA
     ✓ dramas-1-de-2-hernani → 1KiVwrDqw7c
-  ✅ 9 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-13 16:47 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: 7GkHM2me-Vc → https://youtu.be/7GkHM2me-Vc
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (5/5)
-  ✅ Subidos 5 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (55 MB)...
-    ✓ videoId: BBG58LyLw_k → https://youtu.be/BBG58LyLw_k
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 4 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ la-venganza-de-don-mendo → BBG58LyLw_k
-    ✓ cuentos-y-cronicas-obras-completas-vol-xiv → Qu68e7cSlHg
-    ✓ cuentos-y-cronicas-obras-completas-vol-xiv → Gg-L64q4giY
   ✅ 9 miniaturas puestas · quedan 0.
   ```
 
