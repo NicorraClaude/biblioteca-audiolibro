@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-22 16:14 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (2): al video le falta el final: dura N min y el audio N
+     conservados (1): YouTube no devuelve el video (borrado o privado)
+     conservados (1): el video dura N min y se esperaban ~N
+  ✅ Borrados 5 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: cvWLo0btLrk → https://youtu.be/cvWLo0btLrk
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (8/8)
+  ✅ Subidos 8 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (121 MB)...
+    ✓ videoId: L6GX4rAom5A → https://youtu.be/L6GX4rAom5A
+    ✓ agregado a la lista "Audiolibros completos en español"
+  ✅ Subidos 4 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ a-dictionary-of-the-first-or-oldest-words-in-the-english-language-from-the-semi- → 6CPi6YCE7fo
+    ✓ los-monfies-de-las-alpujarras-novela-original → cvWLo0btLrk
+    ✓ la-arana-negra-t-9-9-tomo-9 → L6GX4rAom5A
+  ✅ 15 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-21 18:14 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1400,40 +1441,6 @@
     ✓ la-sirena-negra → Vsyay_vjKMU
     ✓ cuentos-de-poeta → YzRnVdvBqGs
     ✓ cuentos-de-poeta → QEsdPX15rJc
-  ✅ 9 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-14 15:41 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: 809T64e7kxs → https://youtu.be/809T64e7kxs
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (5/5)
-  ✅ Subidos 5 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (160 MB)...
-    ✓ videoId: 2CHLnNqjGKc → https://youtu.be/2CHLnNqjGKc
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 4 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ mala-hierba → 2CHLnNqjGKc
-    ✓ dramas-1-de-2-hernani → iuEdpgXpJBA
-    ✓ dramas-1-de-2-hernani → 1KiVwrDqw7c
   ✅ 9 miniaturas puestas · quedan 0.
   ```
 
