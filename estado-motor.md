@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-23 16:04 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (10): su video figura en más de un libro del catálogo
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (4): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 4 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: 9_G7pYZddJk → https://youtu.be/9_G7pYZddJk
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (8/8)
+  ✅ Subidos 8 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (192 MB)...
+    ✓ videoId: 0qCSQpVF3LY → https://youtu.be/0qCSQpVF3LY
+    ✓ agregado a la lista "Audiolibros completos en español"
+  ✅ Subidos 4 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ obras-dramaticas-de-euripides-2-de-3 → lXlyY7sxIq8
+    ✓ las-aventuras-de-telemaco-seguidas-de-las-de-aristonoo → uXOk2D79tFs
+    ✓ las-siete-partidas-del-rey-don-alfonso-el-sabio-1-de-3 → 9_G7pYZddJk
+  ✅ 14 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-22 16:14 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1407,40 +1448,6 @@
     ✓ los-exploradores-espanoles-del-siglo-xvi → ULeksDzQW7Y
     ✓ en-tranvia-b-cuentos-dramaticos → _loDfrOHCV8
     ✓ en-tranvia-b-cuentos-dramaticos → SIu_SI8Kqeo
-  ✅ 9 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-15 15:53 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: GxBrJRoHWvI → https://youtu.be/GxBrJRoHWvI
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (6/6)
-  ✅ Subidos 6 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (58 MB)...
-    ✓ videoId: QEsdPX15rJc → https://youtu.be/QEsdPX15rJc
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 3 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ la-sirena-negra → Vsyay_vjKMU
-    ✓ cuentos-de-poeta → YzRnVdvBqGs
-    ✓ cuentos-de-poeta → QEsdPX15rJc
   ✅ 9 miniaturas puestas · quedan 0.
   ```
 
