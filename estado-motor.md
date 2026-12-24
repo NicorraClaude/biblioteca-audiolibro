@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-24 15:59 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (2): al video le falta el final: dura N min y el audio N
+     conservados (1): YouTube no devuelve el video (borrado o privado)
+     conservados (1): el video dura N min y se esperaban ~N
+  ✅ Borrados 6 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: Tv7YXov3Lck → https://youtu.be/Tv7YXov3Lck
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (8/8)
+  ✅ Subidos 8 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (188 MB)...
+    ✓ videoId: nDV4LpSeSRA → https://youtu.be/nDV4LpSeSRA
+    ✓ agregado a la lista "Audiolibros completos en español"
+  ✅ Subidos 3 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ historia-del-levantamiento-guerra-y-revolucion-de-espana-5-de-5 → Tv7YXov3Lck
+    ✓ mendizabal → M2sbUwYCXSA
+    ✓ parabolas-b-de-ariel-motivos-de-proteo-el-mirador-de-prospero-nuevos-motivos-de- → t598paV6AsY
+  ✅ 15 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-23 16:04 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1415,39 +1456,5 @@
   ```
   🖼  Miniaturas pendientes: 0 · esta tanda: 0
   ✅ 0 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-16 18:55 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-    ✓ videoId: d1Ij6sbhs88 → https://youtu.be/d1Ij6sbhs88
-    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
-    (6/6)
-  ✅ Subidos 6 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-    · subiendo (145 MB)...
-    ✓ videoId: SIu_SI8Kqeo → https://youtu.be/SIu_SI8Kqeo
-    ✓ agregado a la lista de audiolibros completos
-  ✅ Subidos 3 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-    ✓ los-exploradores-espanoles-del-siglo-xvi → ULeksDzQW7Y
-    ✓ en-tranvia-b-cuentos-dramaticos → _loDfrOHCV8
-    ✓ en-tranvia-b-cuentos-dramaticos → SIu_SI8Kqeo
-  ✅ 9 miniaturas puestas · quedan 0.
   ```
 
