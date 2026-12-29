@@ -179,6 +179,14 @@ if [ "${YT_MINIATURAS:-150}" != "0" ] && [ "$(restante)" -gt 5 ]; then
     run_step "Miniaturas de YouTube" npx tsx scripts/miniaturas-youtube.ts
 fi
 
+# LINK DE COMPRA en los videos de resúmenes con derechos: agrega en la descripción
+# la ficha del libro en la web de su editorial. No hace nada si ya está puesto.
+# Va DESPUÉS de subidas y miniaturas: cada edición gasta cuota de YouTube y lo
+# primero son los videos nuevos.
+if [ "$YOUTUBE" != "0" ] && [ "${YT_LINKS:-150}" != "0" ] && [ "$(restante)" -gt 5 ]; then
+  APLICAR=1 REQ_LIMIT="${YT_LINKS:-150}" run_step "Link de la editorial en los resúmenes" npx tsx scripts/actualizar-links-youtube.ts
+fi
+
 # El catálogo se lleva TODO el tiempo que sobre, de a un libro por vez.
 #
 # Antes esto era una sola llamada con REQ_LIMIT fijo (3 libros) y el job se quedaba

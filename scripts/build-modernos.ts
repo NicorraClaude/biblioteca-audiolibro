@@ -10,6 +10,7 @@
 // - Idempotente: saltea las que ya están completas. MODE=review|summary|audio|all.
 //
 // Uso:  REQ_LIMIT=5 npx tsx scripts/build-modernos.ts
+import { conLinkEditorial } from "./lib/links-compra";
 import "dotenv/config";
 import { r2Put, isR2Configured } from "../src/lib/r2";
 import { prisma, sleep } from "./db";
@@ -116,10 +117,11 @@ async function upsertModerno(m: Moderno) {
   const amazonUrl = m.amazonAsin
     ? `https://www.amazon.com/dp/${m.amazonAsin}`
     : `https://www.amazon.com/s?k=${m.amazonSearch ?? encodeURIComponent(`${m.title} ${m.author}`)}`;
-  const affiliateLinks = JSON.stringify([
+  // El link de la editorial (si hay uno comprobado) va primero: ver lib/links-compra.
+  const affiliateLinks = JSON.stringify(conLinkEditorial(m.slug, [
     { store: "Amazon", url: amazonUrl },
     ...(m.bajalibrosSearch ? [{ store: "Bajalibros", url: `https://www.bajalibros.com/AR/search?q=${m.bajalibrosSearch}` }] : []),
-  ]);
+  ]));
   // El "lo recomienda X" va al principio: es lo que engancha en el catálogo y en
   // los resultados de búsqueda, más que el título solo.
   const recos = m.recomendadoPor?.length

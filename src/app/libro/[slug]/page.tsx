@@ -10,7 +10,7 @@ import { ChatLibro } from "@/components/ChatLibro";
 import { ResumenMedida } from "@/components/ResumenMedida";
 import { Reviews } from "@/components/Reviews";
 import { LANGUAGE_FLAG, LAYER_INFO } from "@/lib/presentation";
-import { withAffiliateTag } from "@/lib/affiliates";
+import { withAffiliateTag, affiliatesActive } from "@/lib/affiliates";
 import { SITE, MARCA, autores, breadcrumb, faqFicha, slugificar, tituloFicha, videoJsonLd } from "@/lib/seo";
 
 // Solo se generan las fichas públicas (dominio público). Cualquier otro slug
@@ -269,19 +269,23 @@ export default async function BookPage({
                 <div className="rounded-2xl border border-amber-200 bg-amber-50/60 p-5">
                 <h2 className="font-display text-lg font-semibold text-amber-900">Dónde conseguirlo</h2>
                 <p className="mt-1 text-sm text-amber-800/90">
-                  Libro con derechos vigentes. Comprándolo desde acá, apoyás la
-                  biblioteca sin costo extra.
+                  Libro con derechos vigentes. Este análisis no lo reemplaza: si te
+                  interesó, comprá la edición original.
+                  {affiliatesActive && " Los links a tiendas pueden dejarnos una comisión, sin costo extra para vos."}
                 </p>
                 <div className="mt-4 flex flex-wrap gap-3">
-                  {book.affiliateLinks.map((a) => (
+                  {/* La editorial va primero y destacada; las tiendas, después y más livianas. */}
+                  {[...book.affiliateLinks].sort((a, b) => Number(!!b.oficial) - Number(!!a.oficial)).map((a) => (
                     <a
                       key={a.store}
-                      href={withAffiliateTag(a.store, a.url)}
+                      href={a.oficial ? a.url : withAffiliateTag(a.store, a.url)}
                       target="_blank"
-                      rel="noopener noreferrer sponsored"
-                      className="inline-flex items-center gap-2 rounded-full bg-amber-600 px-5 py-3 font-semibold text-white shadow-sm transition hover:bg-amber-700 active:scale-95"
+                      rel={a.oficial ? "noopener noreferrer" : "noopener noreferrer sponsored"}
+                      className={a.oficial || !book.affiliateLinks.some((x) => x.oficial)
+                        ? "inline-flex items-center gap-2 rounded-full bg-amber-600 px-5 py-3 font-semibold text-white shadow-sm transition hover:bg-amber-700 active:scale-95"
+                        : "inline-flex items-center gap-2 rounded-full border border-amber-300 bg-white px-5 py-3 font-semibold text-amber-900 transition hover:bg-amber-100 active:scale-95"}
                     >
-                      Ver en {a.store} ↗
+                      {a.oficial ? `Conseguilo en ${a.store} · sitio oficial ↗` : `Ver en ${a.store} ↗`}
                     </a>
                   ))}
                 </div>

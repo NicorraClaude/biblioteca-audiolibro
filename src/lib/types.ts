@@ -7,6 +7,8 @@ export type ContentLayer = 1 | 2 | 3;
 export type AffiliateLink = {
   store: string; // p.ej. "Amazon", "Bajalibros"
   url: string;
+  /** true = ficha del libro en la web de su editorial (no es link de afiliado). */
+  oficial?: boolean;
 };
 
 export type AudioVersion = {

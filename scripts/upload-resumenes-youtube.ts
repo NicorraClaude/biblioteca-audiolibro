@@ -5,6 +5,7 @@
 // Idempotente. Prioriza los que ya tienen audio en R2 y no tienen videoId aún.
 //
 // Uso:   REQ_LIMIT=3 npx tsx scripts/upload-resumenes-youtube.ts
+import { conLinkEditorial, lineaCompraYouTube } from "./lib/links-compra";
 import "dotenv/config";
 import { prisma, sleep } from "./db";
 import { makeVideo } from "./lib/video";
@@ -123,6 +124,9 @@ function buildMetadata(book: any, lang: Language) {
   // tener que editar una sola descripción — editarlas por API exige el scope
   // `youtube` completo, que mandaría la app a verificación de Google otra vez.
   const hasStore = affs.length > 0;
+  // El link a la EDITORIAL sí va directo en la descripción (no es de afiliado): que
+  // quien ve el resumen tenga a un clic dónde comprar el libro original.
+  const lineaEditorial = lineaCompraYouTube(conLinkEditorial(book.slug, affs), isEs ? "es" : "en");
   const disclaimer = isEs
     ? "Este es un análisis original de las ideas centrales de la obra, con nuestras palabras. NO reproduce el texto del libro. Para la experiencia completa, comprá la edición original."
     : "This is an original analysis of the book's central ideas, in our own words. It does NOT reproduce the book's text. For the full experience, get the original edition.";
@@ -132,7 +136,8 @@ function buildMetadata(book: any, lang: Language) {
     `Análisis extenso (~40 min) de las ideas centrales de este best-seller, narrado con IA.`,
     ``,
     `📖 Análisis completo en texto y audio, y más libros: ${SITE}/libro/${book.slug}`,
-    ...(hasStore
+    ...(lineaEditorial ? [``, lineaEditorial] : []),
+    ...(hasStore && !lineaEditorial
       ? [
           ``,
           `🛒 En esa misma página está el link para conseguir el libro original.`,
