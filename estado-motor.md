@@ -1,5 +1,47 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-29 18:25 UTC` · pedidos=10 modernos=0 biblioteca=0 youtube=1
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (8): el video se subió hace menos de N h
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (4): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 0 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+  📺 A subir a YouTube: 0 (de 0 pendientes)
+  🔎 Canal: 1943 videos públicos leídos para evitar repetidos.
+  ✅ Subidos 0 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (126 MB)...
+    ✓ videoId: FajuB_xJBto → https://youtu.be/FajuB_xJBto
+    ✓ agregado a la lista "Full audiobooks in English"
+  ✅ Subidos 2 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ the-pilgrim-s-progress-from-this-world-to-that-which-is-to-come-delivered-under- → FajuB_xJBto
+    ✓ the-thirty-nine-steps → Lbm-8I4UKBE
+    ✓ narraciones-maravillosas-y-biografias-ejemplares-de-algunos-grandes-hombres-humi → FRb6t_edVAc
+  ✅ 3 miniaturas puestas · quedan 0.
+  ```
+- ✅ **Link de la editorial en los resúmenes**
+  ```
+    ✓ como-funciona-el-mundo-realmente (bVH_2X6BK1E)
+    ✓ deng-xiaoping-vogel (6uRUXGdrApw)
+    ✓ la-economia-china-kroeber (Xto1ihB_bMk)
+  ✅ Descripciones actualizadas: 119 · ya lo tenían: 0 · no están en el canal (retirados o privados): 0
+  ```
+
 ## `2026-12-29 16:53 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1461,35 +1503,6 @@
   ```
 
 ## `2026-11-23 20:30 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-  📺 A subir a YouTube: 0 (de 0 pendientes)
-  🔎 Canal: 1394 videos públicos leídos para evitar repetidos.
-  ✅ Subidos 0 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-  📚 Audiolibros completos a subir: 0 (de 0 pendientes)
-  ✅ Subidos 0 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-  🖼  Miniaturas pendientes: 0 · esta tanda: 0
-  ✅ 0 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-22 16:34 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
   ```
