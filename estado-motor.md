@@ -1,5 +1,46 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-29 16:53 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (10): su video figura en más de un libro del catálogo
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (4): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 9 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: 9xl_16R6Q0g → https://youtu.be/9xl_16R6Q0g
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (9/9)
+  ✅ Subidos 9 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (214 MB)...
+    ✓ videoId: OmaDY6mToSI → https://youtu.be/OmaDY6mToSI
+    ✓ agregado a la lista "Full audiobooks in English"
+  ✅ Subidos 8 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ cuentos-chilenos-de-nunca-acabar → 9Q_pV0tvLb4
+    ✓ cuentos-chilenos-de-nunca-acabar → _r62zmAkyJc
+    ✓ narraciones-maravillosas-y-biografias-ejemplares-de-algunos-grandes-hombres-humi → 0lzqx3f7tg4
+  ✅ 17 miniaturas puestas · quedan 0.
+  ```
+
 ## `2026-12-28 19:44 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1449,35 +1490,6 @@
   ```
 
 ## `2026-11-22 16:34 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-  📺 A subir a YouTube: 0 (de 0 pendientes)
-  🔎 Canal: 1394 videos públicos leídos para evitar repetidos.
-  ✅ Subidos 0 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-  📚 Audiolibros completos a subir: 0 (de 0 pendientes)
-  ✅ Subidos 0 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-  🖼  Miniaturas pendientes: 0 · esta tanda: 0
-  ✅ 0 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-21 16:21 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
   ```
