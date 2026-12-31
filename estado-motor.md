@@ -1,5 +1,51 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2026-12-31 16:49 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (10): su video figura en más de un libro del catálogo
+     conservados (1): el video dura N s: demasiado corto para un libro
+     conservados (4): YouTube no devuelve el video (borrado o privado)
+  ✅ Borrados 7 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: DSo4ZAPv4nU → https://youtu.be/DSo4ZAPv4nU
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (8/8)
+  ✅ Subidos 8 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (192 MB)...
+    ✓ videoId: xY40XNkp3xs → https://youtu.be/xY40XNkp3xs
+    ✓ agregado a la lista "Full audiobooks in English"
+  ✅ Subidos 8 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ naturaleza-de-las-cosas-version-en-prosa-del-poema-de-rerum-natura → nM0GBqoyyF0
+    ✓ obras-dramaticas-de-euripides-3-de-3 → WymGF7Nls7U
+    ✓ obras-dramaticas-de-euripides-3-de-3 → yhmjURMaXm4
+  ✅ 16 miniaturas puestas · quedan 0.
+  ```
+- ✅ **Link de la editorial en los resúmenes**
+  ```
+  🛒 Videos de resúmenes con derechos: 134 · con link de editorial: 119 · sin ficha oficial: 15
+  ✅ Descripciones actualizadas: 0 · ya lo tenían: 119 · no están en el canal (retirados o privados): 0
+  ```
+
 ## `2026-12-30 16:37 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1491,35 +1537,6 @@
   ```
 
 ## `2026-11-25 18:48 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-  📺 A subir a YouTube: 0 (de 0 pendientes)
-  🔎 Canal: 1394 videos públicos leídos para evitar repetidos.
-  ✅ Subidos 0 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-  📚 Audiolibros completos a subir: 0 (de 0 pendientes)
-  ✅ Subidos 0 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-  🖼  Miniaturas pendientes: 0 · esta tanda: 0
-  ✅ 0 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-24 19:40 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
   ```
