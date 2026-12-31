@@ -1,5 +1,14 @@
 # Bitácora de crecimiento — la corrida más nueva arriba
 
+## `2026-12-31 17:28 UTC` · objetivo: 8 en español + 4 en inglés
+
+- Ingeridos: 8 (nuevos 8, actualizados 0)
+- Descartados (copyright/idioma/no-rdf): 5
+- Total libros Capa 1 en la base: 1151
+- Ingeridos: 4 (nuevos 4, actualizados 0)
+- Descartados (copyright/idioma/no-rdf): 1
+- Total libros Capa 1 en la base: 1155
+
 ## `2026-12-30 17:30 UTC` · objetivo: 8 en español + 4 en inglés
 
 - Ingeridos: 8 (nuevos 8, actualizados 0)
@@ -253,15 +262,6 @@
 - Total libros Capa 1 en la base: 924
 
 ## `2026-12-02 06:46 UTC` · objetivo: 8 en español + 4 en inglés
-
-- Ingeridos: 0 (nuevos 0, actualizados 0)
-- Descartados (copyright/idioma/no-rdf): 1
-- Total libros Capa 1 en la base: 924
-- Ingeridos: 0 (nuevos 0, actualizados 0)
-- Descartados (copyright/idioma/no-rdf): 0
-- Total libros Capa 1 en la base: 924
-
-## `2026-11-30 22:20 UTC` · objetivo: 8 en español + 4 en inglés
 
 - Ingeridos: 0 (nuevos 0, actualizados 0)
 - Descartados (copyright/idioma/no-rdf): 1
