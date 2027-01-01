@@ -1,5 +1,51 @@
 # Bitácora (estado-motor) — la corrida más nueva arriba
 
+## `2027-01-01 17:03 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
+
+- ✅ **Pedidos de títulos**
+  ```
+  📥 Cola de pedidos: 1 total · 0 a procesar.
+  Nada pendiente. ✅
+  ```
+- ✅ **Fichas modernas**
+  ```
+  💼 Negocios modernos · MODE=all · LIMIT=8
+  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
+  ```
+- ✅ **Limpieza de audios ya subidos**
+  ```
+     conservados (2): al video le falta el final: dura N min y el audio N
+     conservados (1): YouTube no devuelve el video (borrado o privado)
+     conservados (1): el video dura N min y se esperaban ~N
+  ✅ Borrados 8 mp3 de R2 (confirmados en YouTube) · quedan 0 para las próximas corridas.
+  ```
+- ✅ **Subida a YouTube**
+  ```
+    ✓ videoId: 1uyd87b1Shg → https://youtu.be/1uyd87b1Shg
+    ✓ agregado a la lista "Clásicos de la literatura: resúmenes en español"
+    (8/8)
+  ✅ Subidos 8 videos a YouTube.
+  ```
+- ✅ **Audiolibros completos a YouTube**
+  ```
+    · subiendo (111 MB)...
+    ✓ videoId: CduOV2d5cTw → https://youtu.be/CduOV2d5cTw
+    ✓ agregado a la lista "Full audiobooks in English"
+  ✅ Subidos 6 audiolibros completos.
+  ```
+- ✅ **Miniaturas de YouTube**
+  ```
+    ✓ la-simulacion-en-la-lucha-por-la-vida → mUKqrU1hdrI
+    ✓ napoleon-en-chamartin → ZlXmn1-sq9c
+    ✓ divinas-palabras-b-tragicomedia-de-aldea → iTibHn-pGGI
+  ✅ 17 miniaturas puestas · quedan 0.
+  ```
+- ✅ **Link de la editorial en los resúmenes**
+  ```
+  🛒 Videos de resúmenes con derechos: 134 · con link de editorial: 119 · sin ficha oficial: 15
+  ✅ Descripciones actualizadas: 0 · ya lo tenían: 119 · no están en el canal (retirados o privados): 0
+  ```
+
 ## `2026-12-31 16:49 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
@@ -1508,35 +1554,6 @@
   ```
 
 ## `2026-11-26 18:36 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
-
-- ✅ **Pedidos de títulos**
-  ```
-  📥 Cola de pedidos: 1 total · 0 a procesar.
-  Nada pendiente. ✅
-  ```
-- ✅ **Fichas modernas**
-  ```
-  💼 Negocios modernos · MODE=all · LIMIT=8
-  ✅ Tanda lista: 0 fichas generadas · 135 ya estaban · ~0 pendientes.
-  ```
-- ✅ **Subida a YouTube**
-  ```
-  📺 A subir a YouTube: 0 (de 0 pendientes)
-  🔎 Canal: 1394 videos públicos leídos para evitar repetidos.
-  ✅ Subidos 0 videos a YouTube.
-  ```
-- ✅ **Audiolibros completos a YouTube**
-  ```
-  📚 Audiolibros completos a subir: 0 (de 0 pendientes)
-  ✅ Subidos 0 audiolibros completos.
-  ```
-- ✅ **Miniaturas de YouTube**
-  ```
-  🖼  Miniaturas pendientes: 0 · esta tanda: 0
-  ✅ 0 miniaturas puestas · quedan 0.
-  ```
-
-## `2026-11-25 18:48 UTC` · pedidos=10 modernos=8 biblioteca=auto youtube=60
 
 - ✅ **Pedidos de títulos**
   ```
